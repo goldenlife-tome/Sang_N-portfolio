@@ -1,0 +1,74 @@
+Enterprise AI & Agent Engineering
+Intelligent agents and AI-powered business applications
+
+Evidence: Achievement reported by Sang N; not independently verified.
+Category: AI & Intelligent Automation
+Technologies: Azure OpenAI; Copilot Studio
+
+PROJECT CARD SUMMARY
+Engineered AI-powered applications and agents using Azure OpenAI and Copilot Studio, reducing manual workflows by 45%. This work demonstrates the practical application of AI engineering capabilities to enterprise business processes.
+
+PROJECT OVERVIEW
+I engineered AI-powered applications and agents using Azure OpenAI and Copilot Studio, reducing manual workflows by 45%.
+
+This work demonstrates my ability to integrate artificial intelligence into enterprise applications and business processes, combining AI capabilities with application architecture and automation engineering.
+
+My broader approach focuses on developing intelligent solutions that support business users, reduce repetitive work and integrate securely with existing business systems.
+
+The case study presents the reported achievement. It does not establish that all applications and agents were part of one deployment, used the same model or followed a single orchestration architecture.
+
+BUSINESS CHALLENGE
+Traditional rule-based automation can address structured and predictable tasks. Enterprise workflows can also involve unstructured information, requests that require interpretation, contextual responses and incomplete information. AI application and agent engineering may offer additional capabilities for these scenarios when designed with appropriate reliability, access and human oversight.
+
+Typical engineering challenges include interpreting requests, connecting AI capabilities to appropriate business processes, processing information, managing uncertain outputs, protecting sensitive data and ensuring authorized actions. These describe general enterprise AI design challenges, rather than verified details of the reported engagement.
+
+SOLUTION APPROACH
+Engineer AI-powered applications and agents using Azure OpenAI and Copilot Studio to support business workflow automation.
+
+An illustrative architecture groups AI application and agent capabilities together at a high level and depicts their potential relationship to business requests and workflow assistance. It intentionally does not specify direct communication or a shared environment between the two named technologies. The actual applications, agent use cases, integration routes, data sources and execution mechanisms were not provided.
+
+MY ROLE AND CONTRIBUTIONS
+- Engineered AI-powered applications.
+- Developed AI agents using Azure OpenAI and Copilot Studio.
+- Applied AI capabilities to support enterprise workflow automation.
+- Contributed to the reported 45% reduction in manual workflows.
+
+ENGINEERING PERSPECTIVE
+Enterprise AI solutions should treat model outputs as potentially fallible, distinguish informational assistance from workflow actions, and ensure that any material action is authorized.
+
+Relevant general design considerations include:
+- Task definition: identify whether a request requires an informational answer, a structured draft, a permitted action or clarification.
+- Prompt and context management: define suitable instructions, context boundaries, structured output expectations and behavior when information is insufficient.
+- Knowledge and data access: consider only authorized sources and relevant data, and preserve source provenance when needed. Retrieval-based solutions may be considered where appropriate; do not infer RAG in the reported implementation.
+- Application and workflow integration: define clear system interfaces, action inputs, permissions, failure handling and transaction boundaries when connecting agents to external operations.
+- Human oversight: establish appropriate review and approval for actions with material business consequences. Do not rely on model output alone as authorization.
+- Security and governance: apply least privilege, data minimization, suitable authentication, separation of permissions, and safeguards against untrusted embedded instructions and unauthorized tool use.
+- Reliability and evaluation: evaluate responses against task-specific criteria, test edge cases and uncertainty behavior, validate structured outputs and assess the effects of changes.
+- Monitoring and maintenance: consider traceability, operational errors, audit requirements, model changes and lifecycle management.
+
+My broader professional experience includes Power Platform, Copilot Studio, AI Builder, Azure OpenAI, AI agents, LLM APIs, C#/.NET, custom backend services, Power Automate, Dataverse, SQL Server and enterprise systems integration. These are relevant professional capabilities. The reported AI achievement specifically names Azure OpenAI and Copilot Studio. The use of RAG, vector databases, custom orchestration frameworks, a specific model, fine-tuning, Power Automate, Dataverse, Azure Functions, Entity Framework Core, SQL Server, Microsoft Fabric, autonomous agents, multi-agent coordination, particular tool calls or a specific approval system on this engagement is not established by the supplied evidence.
+
+
+CONCEPTUAL TECHNICAL ARCHITECTURE
+The conceptual architecture illustrates:
+1. Business requests: illustrative user inputs.
+2. AI-powered applications and agents: a conceptual capability group containing two separate cards, Azure OpenAI (AI capabilities) and Copilot Studio (agent capabilities).
+3. Workflow assistance: illustrative business outcomes such as providing a response, preparing a draft or supporting a business task.
+
+Arrows represent high-level capability relationships only. There is no direct arrow between Azure OpenAI and Copilot Studio, because the profile does not establish their integration topology, whether they were used together on the same application or how they were configured. The result is displayed separately from the illustrative architecture.
+
+REPORTED OUTCOME
+45% reduction in manual workflows.
+Source: Sang N's updated professional profile:
+"Engineered AI-powered applications and agents using Azure OpenAI and Copilot Studio, reducing manual workflows by 45%."
+
+The original baseline and definition of a manual workflow, measurement period, measurement scope, counts before and after, adoption, evaluation method and individual workflow types were not supplied. The percentage does not establish 45% time saved, reduced cost, increased productivity, reduced staffing, lower error rate or a proportion of tasks fully automated.  The achievement is user-reported, not independently verified.
+
+BUSINESS VALUE
+This work demonstrates the ability to apply AI and agent capabilities to enterprise processes. Potential design objectives include reducing repetitive work, making routine tasks easier, improving access to authorized information, supporting decision-making and preparing workflow actions with appropriate oversight. These are qualitative objectives, not additional independently measured results.
+
+VISUAL ASSET CAPTIONS
+Hero: Original conceptual illustration of enterprise AI capabilities connecting conversational interactions, information and workflow support. Not a live application, customer system, actual model architecture or production topology.
+Hero alt text: A translucent glowing teal sphere of connected nodes on a circular dark metallic plinth, surrounded by three glass panels symbolizing conversation, information and workflow assistance, with restrained teal and violet connections.
+Architecture: Conceptual capability architecture showing business requests, the reported technologies Azure OpenAI and Copilot Studio grouped as AI-powered applications and agents, and illustrative workflow assistance. Actual deployment topology and measurement breakdown were not supplied.
+Architecture alt text: Illustrative business requests feed into a conceptual AI applications and agents group containing separate Azure OpenAI and Copilot Studio cards. The group connects to illustrative workflow assistance. The diagram shows the reported 45% reduction in manual workflows and notes that it is not production topology or a measurement breakdown.

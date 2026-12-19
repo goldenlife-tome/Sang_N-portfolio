@@ -1,0 +1,140 @@
+SANG N — PROFESSIONAL PROFILE
+Portfolio V2 — professional profile
+
+IDENTITY
+Name: Sang N
+Location: Hanoi, Vietnam
+Professional title: Power Platform & C#/.NET Architect | Azure, AI & API Integration
+Experience: 7+ years
+Professional focus: Enterprise software development, low-code and full-code solution architecture, custom backend services, intelligent automation, cloud engineering and enterprise integration.
+
+PROFESSIONAL SUMMARY
+I am a Microsoft Certified Power Platform Consultant and Solution Architect with 7+ years of experience designing and developing enterprise applications, workflow automation, cloud solutions and integrated business systems.
+
+I specialize in combining low-code and full-code technologies to deliver secure, scalable and maintainable enterprise solutions using Power Platform, C#, .NET, Azure and modern data platforms.
+
+My expertise extends beyond traditional low-code development. I design end-to-end application architectures involving custom backend services, relational data models, REST APIs, cloud-native services, intelligent automation, enterprise security and automated deployment pipelines.
+
+From complex business applications and workflow automation to custom software development and AI-powered integrations, I help organizations modernize their operations and connect fragmented business systems through reliable, scalable technology solutions.
+
+PROFESSIONAL POSITIONING
+Two complementary engineering foundations: Microsoft Power Platform and C#/.NET.
+Azure, APIs and intelligent automation connect these foundations to enterprise systems and modern data platforms.
+I combine solution architecture, full-stack development, integration engineering, data engineering and end-to-end technical ownership.
+Personal tagline: Bridging low-code innovation with full-code engineering.
+Portfolio creative concept: Architecting Intelligent Enterprise Systems.
+
+CORE EXPERTISE
+
+Power Platform and application development
+• Power Apps: Canvas and Model-Driven applications, advanced business logic and Dataverse integration.
+• Power Automate: Complex cloud flows, desktop RPA and enterprise workflows.
+• Dataverse: Relational schemas, security roles, business rules, custom APIs and plugins.
+• AI Builder and Copilot Studio: AI-powered business automation and intelligent workflows.
+• Extensibility through custom connectors, backend services and enterprise integrations.
+
+C#/.NET and backend engineering
+• C#, .NET, .NET Core, .NET Framework, ASP.NET, ASP.NET Core and Entity Framework Core.
+• Custom web applications, scalable backend services and REST APIs.
+• Custom connectors, HTTP integrations, advanced JSON processing and relational data models.
+• Secure authentication, structured error handling and transaction management.
+• Integration between low-code applications and full-code backend services.
+
+AI engineering and intelligent automation
+• AI-powered applications, AI agents and intelligent business workflows.
+• Azure OpenAI, LLM APIs and custom AI integrations.
+• Microsoft 365 Copilot.
+• Copilot Studio and AI Builder.
+• Connecting intelligent capabilities to enterprise applications and backend services.
+
+Azure cloud and enterprise integration
+• Azure Functions, Logic Apps, serverless applications and cloud-native services.
+• Enterprise integration architectures, custom APIs, Microsoft Graph and data synchronization.
+• Integrations with Oracle ERP, SQL Server, Snowflake, HubSpot, Stripe and Jira.
+• Secure, reliable and maintainable connections between enterprise systems.
+
+Data engineering and analytics
+• SQL Server, Microsoft Fabric, Snowflake and modern data integrations.
+• Data synchronization, automated data pipelines and large-scale data processing.
+• Power BI semantic models, advanced DAX, DirectQuery and performance optimization.
+
+ALM, DevOps and governance
+• Power Platform managed solutions, environment strategies and solution layering.
+• Azure DevOps, GitHub and automated CI/CD pipelines.
+• Enterprise security models, governance frameworks and deployment strategies.
+• Release coordination, complex troubleshooting and maintainable solution architecture.
+
+Microsoft 365 and digital workplace
+• SharePoint Online, document management, intranets and business applications.
+• Microsoft Teams, Outlook and Microsoft Graph API integrations.
+• Document libraries, metadata structures, permissions and business workflows.
+• Modern workplace solutions and integrated Microsoft 365 services.
+
+SELECTED SKILLS
+Microsoft Power Automate
+Microsoft PowerApps
+C#
+ASP.NET
+.NET Core
+Microsoft Power BI
+Microsoft SharePoint
+Microsoft Azure
+Snowflake
+SQL
+API Integration
+.NET Framework
+Full-Stack Development
+Azure OpenAI Service
+ASP.NET Core
+Automation
+RESTful API
+Microsoft 365 Copilot
+Business Process Automation
+Microsoft SQL Server
+
+SELECTED PROFESSIONAL ACHIEVEMENTS
+• Architected a Power Automate and Dataverse solution supporting 1,500+ users.
+• Reduced Power BI dashboard loading time from 12 seconds to under 2 seconds through performance optimization.
+• Reduced invoice processing time by 80% using Power Automate, custom connectors and AI Builder.
+• Designed Azure DevOps ALM enabling monthly multi-region releases with zero downtime.
+• Engineered Azure Functions and API integrations connecting Oracle ERP, Stripe and enterprise business systems.
+• Developed scalable ASP.NET Core applications and REST APIs, improving performance by 35% across enterprise systems.
+• Engineered AI-powered applications and agents using Azure OpenAI and Copilot Studio, reducing manual workflows by 45%.
+
+EMPLOYMENT HISTORY
+
+Senior M365 & Power Platform Architect | MLTech Soft
+August 2023 – July 2026
+I worked on enterprise business applications and automation solutions, focusing on Power Platform architecture, C#/.NET backend development, and complex system integrations. My responsibilities covered the full development lifecycle, from solution architecture and data modeling to implementation, optimization, and deployment.
+A significant part of my work involved developing advanced Power Automate workflows, designing Dataverse architectures, and extending application capabilities through REST APIs, Microsoft Graph API, Azure Functions, and Logic Apps. I also worked with SQL Server, Power BI semantic models, advanced DAX, DirectQuery, and large-scale data processing when projects required deeper analytics capabilities.
+
+Power Platform Consultant & Data Engineer | Trucell
+June 2021 – October 2023
+I worked on Microsoft cloud solutions, business application development, and enterprise system integrations. My focus was on connecting different business platforms, automating operational processes, and developing customized solutions around Power Platform, Microsoft 365, and Azure.
+I developed Power Apps applications, Power Automate workflows, SharePoint solutions, and custom API integrations for various business requirements. I also worked on backend extensions, SQL databases, data synchronization, and automated processes connecting Microsoft services with external enterprise applications. Reliability, structured error handling, and maintainable integration architecture were important parts of my development work.
+
+Full-Stack M365 Developer | Opus Solution
+July 2019 – April 2021
+I focused on developing SharePoint-based business applications and digital workplace solutions within the Microsoft 365 ecosystem. My work involved building internal portals, document management systems, intranets, and customized business applications to support everyday enterprise operations.
+I worked extensively with SharePoint Online, document libraries, metadata structures, permission models, and business workflows. I also developed Power Automate integrations for document approvals, employee requests, and business process automation, connecting SharePoint applications with Microsoft Teams, Outlook, and other Microsoft 365 services.
+
+Independent M365 & Power Platform Consultant | Freelance
+April 2019 – September 2026
+I worked directly with international clients on solution architecture, Power Platform development, C#/.NET application development, workflow automation, and custom business solutions. Most of my work involved understanding existing business processes, solving technical problems, and building solutions that integrated multiple systems.
+I regularly troubleshot complex Power Automate workflows, failing API integrations, connector limitations, and performance issues in existing implementations. I also developed custom Power Apps, Dataverse solutions, ASP.NET Core applications, REST APIs, automated data pipelines, and enterprise integrations to replace fragmented spreadsheets and manual operations.
+
+Note: Freelance experience overlapped with employed roles. Preserve the supplied dates and overlaps.
+
+INDUSTRIES AND DOMAINS
+Financial services and banking; healthcare; manufacturing; logistics and supply chain; retail and e-commerce; technology and SaaS; professional services.
+
+WHY WORK WITH ME
+• Solution architecture: Secure, scalable and maintainable enterprise application architectures.
+• Full-stack development: Power Apps, Power Automate, Dataverse, Azure, C#, .NET, ASP.NET Core and REST APIs.
+• Enterprise integration: Custom APIs, custom connectors and third-party system integrations.
+• AI engineering: AI-powered applications, intelligent automation and LLM integrations.
+• DevOps and ALM: Automated deployment, environment management and CI/CD.
+• Technical ownership: Architecture design, complex troubleshooting and end-to-end solution delivery.
+
+CONTACT POSITIONING
+If you need a Power Platform & .NET Architect who can go beyond standard low-code development and deliver complete enterprise applications, cloud solutions, AI integrations and automation solutions, let's discuss your project.

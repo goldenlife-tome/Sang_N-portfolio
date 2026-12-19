@@ -1,0 +1,24 @@
+SANG N — HOMEPAGE COPY
+Name: Sang N
+Location: Hanoi, Vietnam
+Primary headline: Power Platform & C#/.NET Architect
+Supporting line: Azure, AI & API Integration
+Tagline: Bridging low-code innovation with full-code engineering.
+Introduction: I design secure, scalable enterprise applications by connecting Power Platform, C#/.NET, Azure, intelligent automation and enterprise APIs.
+Primary action: Explore Projects
+Secondary action: Explore Architecture
+Contact action: Discuss Your Project
+
+About: I am a Microsoft Certified Power Platform Consultant and Solution Architect with 7+ years of experience designing and developing enterprise applications, workflow automation, cloud solutions and integrated business systems.
+Approach: I combine low-code and full-code engineering to build maintainable business applications, connect enterprise systems and deliver intelligent automation.
+Contact invitation: Let's discuss your enterprise application, cloud, AI or integration needs.
+
+SELECTED REPORTED ACHIEVEMENTS
+7+ years — enterprise software development and solution architecture.
+1,500+ users — supported by the Power Automate and Dataverse solution.
+35% performance improvement — ASP.NET Core applications and REST APIs across enterprise systems.
+45% reduction in manual workflows — Azure OpenAI and Copilot Studio applications and agents.
+80% invoice processing time reduction — Power Automate, custom connectors and AI Builder.
+12 seconds to under 2 seconds — Power BI dashboard loading time.
+Zero downtime — reported outcome of monthly multi-region releases using Azure DevOps ALM.
+These are separately reported achievements, not results of one project. No independent verification or overall uptime guarantee is implied.

@@ -1,0 +1,65 @@
+Enterprise API Integration
+Connecting enterprise business platforms through Azure Functions and custom APIs
+
+Evidence: Achievement reported by Sang N; not independently verified.
+Category: Azure Cloud & Enterprise Integration
+Technologies: Microsoft Azure Functions; API integrations
+
+PROJECT CARD SUMMARY
+Engineered Azure Functions and API integrations connecting Oracle ERP, Stripe and enterprise business systems, demonstrating custom cloud-based integration engineering beyond standard connectors.
+
+PROJECT OVERVIEW
+I engineered Azure Functions and API integrations connecting Oracle ERP, Stripe and enterprise business systems. This work demonstrates my ability to extend application capabilities through custom cloud services and connect different enterprise platforms using API-based integration.
+
+The case study focuses on the technology and platform connectivity described in my updated professional profile. It does not establish that every platform was connected through one shared deployment or a particular route, nor does it describe a specific financial transaction process.
+
+BUSINESS CHALLENGE
+Enterprise applications frequently differ in their information structures, interface contracts, authentication requirements and operational responsibilities. Connecting them requires more than issuing requests: integration design needs to consider how information moves across system boundaries, how responses are interpreted, how errors are handled and how the solution can be maintained.
+
+SOLUTION APPROACH
+Use Azure Functions and API integrations to extend application connectivity across enterprise platforms. An illustrative cloud integration layer can coordinate requests, handle interface boundaries and transform messages into formats expected by connected applications.
+
+The confirmed platforms named in the achievement are Oracle ERP, Stripe and enterprise business systems. Exact API endpoint contracts, triggering mechanisms, data exchange directions, authentication methods, connection topology, payloads and application hosting arrangements are not documented. The accompanying architecture summarizes possible capability relationships rather than a production API map.
+
+MY ROLE AND CONTRIBUTIONS
+- Engineered integrations using Azure Functions.
+- Developed API-based integrations across enterprise business platforms.
+- Worked on enterprise integrations involving Oracle ERP, Stripe and other enterprise business systems.
+- Applied a cloud and backend engineering perspective to connecting systems beyond standard application connectors.
+
+ENGINEERING PERSPECTIVE
+A maintainable integration architecture should separate platform interfaces from business processing responsibilities. Cloud-based functions can serve as integration components, but successful connectivity also depends on clear contracts, appropriate access boundaries and predictable handling of information.
+
+Relevant design considerations for this class of solution include:
+- Interface contracts: Define expected request and response structures and validation requirements.
+- Data transformation: Translate information between different domain models and structured message formats.
+- Authentication and authorization: Consider secure access to each interface and appropriate credential handling.
+- Reliability: Consider failure classification, bounded retries where appropriate, prevention of duplicate effects and controlled recovery.
+- Error handling: Preserve useful failure context without exposing secrets or sensitive business information.
+- Observability: Consider how integration execution and outcomes can be diagnosed and monitored.
+- Maintainability: Keep platform-specific details isolated and design interface changes with compatibility in mind.
+
+These are general design considerations, not verified implementation choices. The specific code language, framework, API protocol, authentication mechanism, Azure Functions hosting plan, triggers, retry behavior, data stores, monitoring services or security configuration used in this project were not supplied.
+
+CONCEPTUAL TECHNICAL ARCHITECTURE
+The conceptual architecture places Azure Functions at the center as a representation of cloud integration services.
+The three surrounding nodes represent:
+1. Oracle ERP: a named enterprise platform in the reported achievement.
+2. Stripe: a named connected platform in the reported achievement.
+3. Enterprise business systems: connected business applications not individually identified in the supplied profile.
+The connecting lines illustrate each platform's conceptual relationship to the integration layer. They are intentionally non-directional and do not claim a shared hub architecture, actual API topology, sequence, bidirectional traffic or a direct Oracle-to-Stripe integration.
+Authentication, transformation, error handling and observability appear as cross-cutting design considerations.
+
+REPORTED OUTCOME
+Engineered Azure Functions and API integrations connecting Oracle ERP, Stripe and enterprise business systems.
+Source: Sang N's updated professional profile.
+The reported outcome establishes the stated integration work and the named platforms, rather than verified numerical results. No transaction volumes, processing performance, service availability, cost savings, financial gains or number of integrated customers were supplied.
+
+BUSINESS VALUE
+The work demonstrates the capability to connect enterprise systems through purpose-built cloud and API integrations. Potential objectives include better information exchange, reduced need for isolated application processes, maintainable system connectivity and easier troubleshooting. These are qualitative architectural objectives, not independently measured project outcomes.
+
+VISUAL ASSET CAPTIONS
+Hero: Original conceptual illustration of a cloud integration hub connecting distinct enterprise platforms through illuminated paths. Not a photograph of customer infrastructure or proof of a production architecture.
+Hero alt text: A translucent cloud-shaped glass hub with symbolic code brackets and a lightning bolt, connected by glowing cyan lines to three distinct buildings representing enterprise information, a connected payment platform and business applications.
+Architecture: Conceptual connectivity across Oracle ERP, Stripe and enterprise business systems through Azure Functions. Lines represent illustrative relationships; actual routes and topology were not supplied.
+Architecture alt text: Azure Functions sits between three separate conceptual platform nodes labeled Oracle ERP, Stripe and enterprise business systems. Non-directional connectors link each node to the cloud integration services box. The diagram includes authentication, transformation, error handling and observability as general design considerations.

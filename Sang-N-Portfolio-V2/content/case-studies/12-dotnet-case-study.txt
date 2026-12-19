@@ -1,0 +1,73 @@
+ASP.NET Core & REST API Engineering
+Scalable backend services and enterprise application performance
+
+Evidence: Achievement reported by Sang N; not independently verified.
+Category: C#/.NET & Backend Engineering
+Technologies: ASP.NET Core; REST APIs
+
+PROJECT CARD SUMMARY
+Developed scalable ASP.NET Core applications and REST APIs, improving performance by 35% across enterprise systems. This work demonstrates the ability to engineer custom backend applications beyond standard low-code development.
+
+PROJECT OVERVIEW
+I developed scalable ASP.NET Core applications and REST APIs, improving performance by 35% across enterprise systems.
+
+This achievement demonstrates my ability to develop custom backend services and API-based applications that extend enterprise business capabilities beyond standard low-code platforms.
+
+My broader engineering approach combines application architecture, structured data access, business logic, system integration and performance optimization to deliver maintainable enterprise software.
+
+BUSINESS CHALLENGE
+Enterprise applications often need to handle evolving business requirements and complex application interactions. Backend engineering therefore involves not only implementing application logic, but also considering performance, scalability, data access, interface contracts and the ongoing maintainability of the software.
+
+Typical challenges include responsiveness, processing efficiency, maintainable business logic, reliable API communication, structured data access, scalable application design and predictable validation and error handling. These describe relevant engineering challenges, not a documented list of the issues discovered during the specific reported engagement.
+
+SOLUTION APPROACH
+Develop scalable applications and REST APIs using ASP.NET Core. The accompanying conceptual architecture depicts an application client exchanging requests and responses with an ASP.NET Core backend exposing REST APIs. The backend may interact with illustrative data or service dependencies as appropriate to a given application.
+
+The actual application structure, implementation details, dependency types, hosting environment, optimization techniques and measurement context were not supplied.
+
+MY ROLE AND CONTRIBUTIONS
+- Developed scalable ASP.NET Core applications.
+- Developed REST APIs for enterprise systems.
+- Contributed to the reported application and enterprise system performance improvement.
+- Applied an enterprise application development perspective to the design of maintainable backend software.
+
+ENGINEERING PERSPECTIVE
+Backend engineering requires attention to the full request processing path and the responsibilities of each application component. A maintainable architecture should keep interface definitions, application behavior and dependency access appropriately separated.
+
+Relevant design considerations include:
+- API contracts: define request and response shapes, validation rules, appropriate status codes and compatibility expectations.
+- Application logic: isolate business rules from transport and dependency-specific concerns.
+- Data access: consider efficient query behavior, mapping between application and persistence models, transaction boundaries and unnecessary data retrieval.
+- Application performance: identify bottlenecks using measurements before choosing optimization techniques. Consider asynchronous I/O, query efficiency, payload sizes, workload characteristics and caching when appropriate.
+- Security: consider authentication, authorization, secrets handling and input validation.
+- Reliability: handle failures predictably, avoid leaking sensitive details in responses and consider recovery requirements.
+- Maintainability: define clear responsibilities, appropriate dependency boundaries and testing strategies.
+- Observability: make application behavior and relevant performance measurements diagnosable.
+
+My broader professional expertise includes C#, .NET, ASP.NET Core, Entity Framework Core, SQL Server, REST APIs, Azure and enterprise ALM/CI/CD. These capabilities belong in the portfolio's expertise and experience sections. The profile's specific ASP.NET Core achievement establishes ASP.NET Core and REST APIs; no particular language, ORM, database, Azure resource, hosting model, architectural pattern, authentication scheme, query strategy, cache, monitoring tool, messaging infrastructure or deployment method was identified for the measured engagement. Do not present them as confirmed case-specific technologies or implemented optimization techniques.
+
+CONCEPTUAL TECHNICAL ARCHITECTURE
+Three high-level components:
+1. Application client: an illustrative business application or connected system that exchanges requests and responses with the backend.
+2. ASP.NET Core: represents the REST API boundary and application processing responsibilities.
+3. Data or services: represents possible application dependencies, not named or confirmed databases or external systems.
+
+Two-headed arrows between adjacent nodes show conceptual request/response and dependency interaction. The diagram intentionally does not show direct client access to the dependency layer. The diagram is an explanatory representation, not actual production topology or a benchmark breakdown.
+
+A distinct callout shows the reported performance improvement without assigning specific measurements to any one layer.
+
+REPORTED OUTCOME
+35% performance improvement across enterprise systems.
+Source: Sang N's updated professional profile:
+"Developed scalable ASP.NET Core applications and REST APIs, improving performance by 35% across enterprise systems."
+
+The performance indicator, baseline, post-change measurement, test workload, measurement period, optimization methods and number of affected systems were not supplied. Keep the result in the reported form. The number does not establish 35% lower response latency, query time, CPU utilization or cost, 35% higher throughput, 35% faster page loading or a measured improvement in every endpoint.  The achievement is user-reported and not independently verified.
+
+BUSINESS VALUE
+The work demonstrates an ability to build backend applications and APIs while addressing enterprise performance requirements. Relevant qualitative architectural objectives include maintainable application logic, dependable interfaces, responsiveness and extensibility. These are potential benefits and design goals, not further independently measured outcomes.
+
+VISUAL ASSET CAPTIONS
+Hero: Original conceptual illustration of a modular backend application processing core and connected clients and data services. Not a photograph of a customer environment or actual application architecture.
+Hero alt text: A glass and metal multilayer processing chassis with a code-bracket symbol, illuminated indigo and blue pathways linking abstract laptop, tablet and mobile clients to the core and data-like structures.
+Architecture: Conceptual backend architecture linking an application client to ASP.NET Core REST API and application logic, and then to illustrative data or service dependencies. The reported performance improvement appears independently of the illustrative components.
+Architecture alt text: Application client exchanges requests and responses with the ASP.NET Core backend, which connects to illustrative data or services. The diagram states the reported 35% performance improvement across enterprise systems and identifies itself as conceptual rather than a production topology or benchmark breakdown.

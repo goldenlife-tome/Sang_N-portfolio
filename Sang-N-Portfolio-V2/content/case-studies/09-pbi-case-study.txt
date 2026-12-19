@@ -1,0 +1,70 @@
+Power BI Performance Engineering
+Optimizing analytics responsiveness for a more efficient business intelligence experience
+
+Evidence: Achievement reported by Sang N; not independently verified.
+Category: Data & Analytics Engineering
+Technologies: Microsoft Power BI
+
+PROJECT CARD SUMMARY
+Optimized a Power BI dashboard, reducing its reported loading time from 12 seconds to under 2 seconds and improving analytics responsiveness.
+
+PROJECT OVERVIEW
+I optimized an existing Power BI dashboard, reducing dashboard loading time from 12 seconds to under 2 seconds. The project demonstrates my ability to move beyond report creation and address the engineering challenges that affect analytics responsiveness.
+
+The emphasis is on the reported result and the importance of engineering-led performance optimization. The specific dashboard, performance bottlenecks, tuning changes and benchmark conditions are not disclosed in the available material.
+
+BUSINESS CHALLENGE
+A slow-loading dashboard interrupts analytical work and makes it harder for users to interact with business information efficiently. Performance problems can arise at several points in the analytics execution path, including data retrieval, semantic model design, calculation logic, query execution and report visual rendering.
+
+The engineering challenge is to identify the actual bottleneck, implement a targeted improvement and verify that the analytical results remain correct. These are general objectives; the specific baseline conditions and root cause of this engagement were not supplied.
+
+SOLUTION APPROACH
+Perform Power BI performance optimization to improve the responsiveness of an existing dashboard. My reported outcome was a reduction in dashboard loading time from 12 seconds to under 2 seconds.
+
+A conceptual investigation can consider the analytics path from source data through semantic model behavior, calculations and report visuals. Performance engineering typically benefits from isolating the relevant bottleneck, comparing measurements under comparable conditions and validating that the optimized report preserves the intended analytical results. The supplied information does not identify which specific investigative tools, storage modes, calculations, model changes or visual adjustments were used in this case.
+
+MY ROLE AND CONTRIBUTIONS
+- Performed performance optimization on an existing Microsoft Power BI dashboard.
+- Improved reported loading time from 12 seconds to under 2 seconds.
+- Applied an engineering-led perspective to analytics responsiveness.
+
+ENGINEERING PERSPECTIVE
+My broader Power BI experience includes semantic models, advanced DAX, DirectQuery and large-scale data processing, as stated in my professional profile. These skills inform how I reason about performance across different parts of an analytics solution. They are not identified as specific implementation techniques used in this project.
+
+Relevant performance investigation areas:
+- Data retrieval: Inspect how source data is retrieved, which data is necessary and potential sources of query overhead.
+- Semantic model: Consider table relationships, column cardinality, data structures and storage behavior.
+- Calculations: Review measure logic, query complexity and calculation costs.
+- Report visuals: Consider visual complexity, filter behavior, interactions and rendering overhead.
+- Measurement: Compare appropriate loading-time measurements while accounting for comparable test conditions and cache behavior.
+- Validation: Check that the resulting analytical values and report behavior remain correct after changes.
+
+These are general engineering considerations and possible investigation areas. No particular DAX rewrite, relationship change, aggregation, storage mode, indexing strategy, query folding technique, source platform, report configuration, diagnostic tool or caching change was supplied for this specific project. Do not claim such changes were implemented or caused the reported improvement.
+
+CONCEPTUAL PERFORMANCE PATH
+1. Data sources: Data retrieval and source-query behavior.
+2. Semantic model: Relationships and storage.
+3. Calculations: Query and measure logic.
+4. Report visuals: Rendering and interactions.
+The ordered diagram groups general investigation areas along an illustrative analytics execution path. It is not a literal data-flow topology or a verified breakdown of the dashboard's loading time. Actual query execution can involve interactions between layers, and timing components are not necessarily additive.
+
+REPORTED OUTCOME
+Before: 12 seconds dashboard loading time.
+After: under 2 seconds dashboard loading time.
+Source: Sang N's supplied professional profile and earlier personal technical case-study material. The final loading time is an upper bound, not an exact measurement of 2 seconds.
+
+DERIVED IMPROVEMENT
+Based on the reported figures:
+- More than 10 seconds reduction in dashboard loading time (12 seconds minus a value below 2 seconds).
+- More than 83% reduction in dashboard loading time. With a 12-second baseline and true after value below 2 seconds, the reduction exceeds (12 - 2) / 12 × 100%, or 83.333...%.
+These are arithmetic derivations from the reported outcome, not further independent benchmark measurements. Because the measurement conditions and precision are not provided, avoid asserting a reproducible speedup, per-query latency, refresh-time improvement, resource savings, concurrent-user capacity or broader performance guarantee.
+
+
+BUSINESS VALUE
+The reported project outcome demonstrates the ability to improve analytics responsiveness through performance engineering. A more responsive dashboard can help users interact with information more efficiently. No separately measured business savings, productivity improvements, additional user counts or system resource metrics were supplied.
+
+VISUAL ASSET CAPTIONS
+Hero: Original conceptual illustration of an optical data processor transforming a dense data stream into organized analytics output. Not a photograph of client infrastructure, a real report screenshot or performance evidence.
+Hero alt text: A precision gold and dark-metal optical processor focuses a dense stream of illuminated data particles into orderly translucent analytics bars in a graphite architectural studio.
+Architecture: General investigation areas across the analytics execution path, with the reported improvement from 12 seconds to under 2 seconds. The illustrated categories are diagnostic considerations, not confirmed tuning steps.
+Architecture alt text: Four conceptual areas—data sources, semantic model, calculations and report visuals—are linked in order. A separate comparison shows reported dashboard loading time before at 12 seconds and after at under 2 seconds.

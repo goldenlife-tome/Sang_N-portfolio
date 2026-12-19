@@ -1,0 +1,73 @@
+Microsoft 365 Modern Workplace
+Connected people, enterprise information and intelligent business workflows
+
+Evidence: Employment experience and company/product context; not an assertion of ownership of every capability.
+Category: Microsoft 365 & Digital Workplace
+Company: Opus Solution
+Role: Full-Stack M365 Developer at Opus Solution (employment context)
+Technologies: SharePoint Online; Microsoft 365; Microsoft Teams; Outlook; Exchange Online; OneDrive; Power Automate
+
+PROJECT CARD SUMMARY
+A connected Microsoft 365 digital workplace bringing together SharePoint intranets, departmental information, document governance, collaboration and automated business workflows.
+
+PROJECT OVERVIEW
+The Tasken Modern Workplace ecosystem from Opus Solution brings people, information, internal communication and business applications into an integrated digital work environment. SharePoint Online provides a foundation for organizational content and portals, while Microsoft 365 collaboration services connect employees with documents, communications and enterprise resources. Power Automate extends the workplace with process automation.
+
+BUSINESS CHALLENGE
+Employees often work across separate communication channels, document repositories, departmental systems and manual administrative processes. Fragmentation makes information harder to locate, creates inconsistent document and permission practices, and complicates routine approvals, requests and cross-department coordination. Organizations need a coherent digital workplace that combines structured information access, collaboration and repeatable business processes.
+
+SOLUTION
+A Microsoft 365-based digital workplace provides an integrated foundation for corporate intranets, department portals, document management and internal business applications. Microsoft Teams, Outlook, Exchange Online and OneDrive support communication and collaboration. Power Automate connects business activities to workflows such as approvals, employee requests and notifications. Controlled access and structured information management support governance across the workplace.
+
+KEY FUNCTIONAL CAPABILITIES
+- Enterprise intranet: Centralize organizational news, announcements, internal resources and access to business applications.
+- Department portals: Provide dedicated spaces for departmental information, collaboration, documentation and operational activities.
+- Document management: Organize files using SharePoint libraries, metadata and permission structures; support collaborative editing.
+- Communication and collaboration: Connect employees through Teams, Outlook, shared calendars and collaborative workspaces.
+- Business process automation: Support document approvals, employee requests, notifications and recurring internal workflows with Power Automate.
+- Information governance: Establish structured information access, permissions and organizational content management.
+- Cross-device access: Enable access to relevant workplace information and services across desktop and mobile devices.
+
+CONCEPTUAL FUNCTIONAL ARCHITECTURE
+1. Employees, departments and management interact with an integrated digital workplace.
+2. The workplace groups corporate intranet, department portals, document management, business applications, approvals and requests, and news and announcements.
+3. The Microsoft 365 ecosystem comprises SharePoint Online, Microsoft Teams, Outlook / Exchange Online, OneDrive and Power Automate.
+4. Access permissions and information governance apply across the workplace.
+
+Architecture caption: Conceptual digital workplace architecture based on the supplied product material and professional experience. Connections illustrate capability relationships, not physical deployments, exact system interfaces or production data flows.
+
+MY ROLE AND CONTRIBUTIONS
+As a Full-Stack M365 Developer at Opus Solution (July 2019 – April 2021), I developed SharePoint-based enterprise business applications and digital workplace solutions. My work focused on:
+- Internal portals, intranets and applications supporting everyday business operations.
+- SharePoint Online document libraries, metadata structures and document management.
+- Permission models and controlled access to organizational resources.
+- Power Automate workflows for document approvals, employee requests and business process automation.
+- Integrations connecting SharePoint applications with Microsoft Teams, Outlook and other Microsoft 365 services.
+
+These contributions describe my documented Opus Solution employment scope and relevant experience. The supplied information does not establish individual ownership of every Tasken Modern Workplace product capability.
+
+ENGINEERING PERSPECTIVE
+The modern workplace illustrates that enterprise collaboration requires more than a collection of applications. Information architecture, document organization, access controls, user experience and workflow integration need to reinforce one another. A folder or portal structure should reflect how people find and use information; permission practices need to align with organizational responsibilities; and automation should reduce repetitive coordination without obscuring process ownership.
+
+My work with SharePoint-based applications, structured content, permission models and connected workflows helped establish a foundation for my later focus on Power Platform solution architecture, enterprise application development, integration and cloud solutions.
+
+BUSINESS VALUE
+- Centralized access to organizational information and resources.
+- More structured document management.
+- Better collaboration and coordination between departments.
+- Reduced reliance on manual approval and administrative workflows.
+- Consistent access to corporate information and business applications.
+- Stronger alignment between information organization and access requirements.
+
+These are qualitative intended benefits of a connected digital workplace. No independently verified project-specific user counts, productivity gains, adoption rates, time savings or other numerical outcomes were supplied.
+
+VISUAL ASSET CAPTIONS
+Hero: Original conceptual illustration of people, enterprise information and connected digital workplace services. Not an actual Tasken interface, client site or Opus Solution office photograph.
+Hero alt text: Employees collaborating in a modern connected office with translucent symbols for intranet portals, documents, messaging, email and approval workflows.
+Architecture: Conceptual digital workplace architecture based on the supplied product material and professional experience. Connections illustrate capability relationships, not physical deployments, exact system interfaces or production data flows.
+Architecture alt text: Employees, departments and management access workplace capabilities including corporate intranet, department portals, document management, business applications, approvals and requests, and announcements, connected to SharePoint Online, Microsoft Teams, Outlook and Exchange, OneDrive and Power Automate, with cross-cutting governance.
+
+SUPPLIED PUBLIC REFERENCES
+https://tasken.io/en/products/modern-workplace
+https://o365.vn/our-product/intranet-portal/
+Source context: supplied project/company material; links and claims have not been independently reverified in this consolidation.

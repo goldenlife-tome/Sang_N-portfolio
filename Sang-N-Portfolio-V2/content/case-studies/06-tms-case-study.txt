@@ -1,0 +1,76 @@
+Enterprise Microsoft Cloud & Integration
+Connecting enterprise applications, cloud services, business processes and data
+
+Evidence: Employment experience and company/product context; not an assertion of ownership of every capability.
+Category: Azure Cloud & Enterprise Integration
+Company: Trucell
+Role: Power Platform Consultant & Data Engineer at Trucell (employment context)
+Technologies: Microsoft Azure; Microsoft 365; Power Apps; Power Automate; SharePoint Online; REST APIs; JSON; SQL databases
+
+PROJECT CARD SUMMARY
+Enterprise cloud and integration engineering connecting Microsoft 365 and Power Platform applications with Azure, REST APIs, backend services and SQL databases to support automated business processes and reliable information exchange.
+
+PROJECT OVERVIEW
+During my time at Trucell, I worked on enterprise Microsoft cloud solutions that connected business applications, information and operational workflows. My work combined Power Platform, Microsoft 365, Azure, backend extensions and custom integrations to support organizations with application development, business process automation and data synchronization.
+This case study summarizes a body of consulting and engineering experience, rather than claiming that all capabilities were deployed together in one client environment.
+
+BUSINESS CHALLENGE
+Organizations frequently rely on separate operational applications, document repositories, databases and external services. Disconnected systems can make business information difficult to synchronize and increase dependence on repetitive manual processes. Integration work also needs to accommodate differing data structures, service behavior and workflow failures. The goal is to connect these applications and processes in a way that is reliable, understandable and maintainable.
+
+SOLUTION APPROACH
+Use Power Apps and SharePoint Online to develop business-facing applications and structured information experiences. Use Power Automate for workflow orchestration, approvals and operational automation. Extend Microsoft cloud applications through custom API integrations and backend services where standard capabilities do not meet business requirements. Incorporate SQL databases, data transformation and automated synchronization to support information exchange between business platforms. Consider error handling, access controls, reliability and monitoring across integration boundaries.
+The architecture illustrates recurring solution capabilities from the supplied experience; it is not a literal production system.
+
+MY ROLE AND CONTRIBUTIONS
+As a Power Platform Consultant & Data Engineer at Trucell (June 2021 – October 2023), I:
+- Developed customized Power Apps applications for business operations.
+- Implemented Power Automate solutions for operational workflows and approvals.
+- Developed SharePoint Online applications and document-centric processes.
+- Implemented API integrations between Microsoft services and external business applications.
+- Worked on backend extensions, SQL databases, automated data synchronization and connected business processes.
+- Troubleshot workflow and integration failures and worked to improve operational reliability.
+- Designed structured error-handling mechanisms for maintainable automation.
+
+KEY SOLUTION CAPABILITIES
+- Enterprise application development: Power Apps and SharePoint business applications adapted to operational requirements.
+- Business process automation: Automated workflows, approvals and recurring tasks using Power Automate.
+- Cloud and backend extensions: Azure-based capabilities and backend services extending the Microsoft business application ecosystem.
+- API integration: REST connectivity, JSON processing and data exchange between enterprise platforms.
+- Data engineering: SQL databases, data transformation and automated synchronization across systems.
+- Integration reliability: Structured error handling, troubleshooting and monitoring considerations for connected applications and workflows.
+- Microsoft 365 integration: Connecting collaboration and information services to business applications.
+
+CONCEPTUAL TECHNICAL ARCHITECTURE
+1. Business users, operations teams and management interact with business applications and automated processes.
+2. The Microsoft 365 and Power Platform layer groups Power Apps, Power Automate and SharePoint Online.
+3. The cloud and integration services layer brings together Azure and backend services, REST APIs and JSON, and data synchronization.
+4. Business systems, external services and SQL databases represent connected enterprise information sources and platforms.
+5. Access controls, error handling, reliability and monitoring are cross-cutting integration design considerations.
+The lines show illustrative functional relationships, not the direction of actual data flows, specific APIs or a production deployment topology. This conceptual model summarizes capabilities; it does not imply that every depicted service was used together in one solution.
+
+ENGINEERING PERSPECTIVE
+A dependable enterprise integration architecture must account for more than point-to-point connectivity. Business applications need clear data ownership, consistent information exchange and integration behavior that remains understandable when failures occur. Backend extensions can address gaps in standard connectors, while data transformation and synchronization help bridge systems with different structures and requirements.
+
+Relevant design considerations include interface contracts, input validation, consistent JSON mapping, secure access, error classification, recovery behavior and operational visibility. These are general engineering considerations, rather than claims about particular authentication schemes, retry implementations, monitoring tools or production service configurations.
+
+My experience at Trucell strengthened the connection between Power Platform development, Microsoft cloud solutions, API-based integration and data engineering. It is a natural bridge between my early Microsoft 365 development work and my later focus on full-code and low-code enterprise solution architecture.
+
+BUSINESS VALUE
+- Connected enterprise systems and more consistent information exchange.
+- Reduced reliance on repetitive manual operational activities.
+- Automated processes supporting business applications and collaboration.
+- Improved structure for data integration and synchronization.
+- More maintainable integration solutions through structured error handling and troubleshooting.
+- Greater ability to extend Microsoft cloud applications to address business requirements.
+
+The benefits are qualitative descriptions of the solution objectives and reported work. No numerical project-specific outcomes were supplied.
+
+VISUAL ASSET CAPTIONS
+Hero: Original conceptual illustration of interconnected business applications, cloud infrastructure, automation and data services. Not an actual client site, Trucell office or production system.
+Hero alt text: Translucent cloud-shaped infrastructure hub linking application, automation, API and database symbols to connected business systems in a modern enterprise setting.
+Architecture: Conceptual integration architecture illustrating relationships between business users, Microsoft 365 and Power Platform, Azure and integration services, external systems and SQL databases, with cross-cutting reliability considerations.
+Architecture alt text: Business users, operations teams and management connect to Power Apps, Power Automate and SharePoint Online in the Microsoft 365 ecosystem. These capabilities connect conceptually to Azure and backend services, REST APIs and JSON, and data synchronization, with business systems, external services and SQL databases. Access controls, error handling, reliability and monitoring are cross-cutting considerations.
+
+SUPPLIED PUBLIC REFERENCES
+https://trucell.com.au/solutions/microsoft-solutions/
+Source context: supplied project/company material; links and claims have not been independently reverified in this consolidation.

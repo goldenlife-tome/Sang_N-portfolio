@@ -1,0 +1,52 @@
+SANG N PORTFOLIO V2 — HOMEPAGE CONCEPT
+18 December 2026
+
+CREATIVE CONCEPT
+Architecting Intelligent Enterprise Systems
+An independent enterprise software architect connecting low-code, full-code, cloud, AI and business systems. The homepage should make that identity immediately apparent, then substantiate it through selected work, architecture and engineering outcomes.
+
+HERO COPY
+Name: Sang N
+Location: Hanoi, Vietnam
+Primary headline: Power Platform & C#/.NET Architect
+Supporting line: Azure, AI & API Integration
+Tagline: Bridging low-code innovation with full-code engineering.
+Introduction: I design secure, scalable enterprise applications by connecting Power Platform, C#/.NET, Azure, intelligent automation and enterprise APIs.
+Primary action: Explore Projects
+Secondary action: Explore Architecture
+Contact action: Discuss Your Project
+
+VISUAL CENTERPIECE
+Use public/assets/personal/homepage-concept-illustration.webp as a reference and optimized static fallback. It depicts a cinematic Earth showing East and Southeast Asia, surrounded by integrated engineering capabilities. It is original conceptual artwork, not a literal map, actual technology deployment, or evidence of clients in specific locations.
+Keep the original dark navy visual identity from docs/portfolio-v2-visual-direction.txt. The illustration uses restrained luminous glass modules and technology-specific accents. The violet low-code module and indigo full-code module have equal prominence, with cloud, AI, API connectivity, data and DevOps as related capabilities.
+If feasible within performance and free-resource constraints, build an interactive 3D globe initialized to a view centered on Hanoi, Vietnam, using reliable geographic coordinates and correctly positioned labels. Use purposeful orbital interactions to reveal capability details or links to Expertise and Architecture Lab. Do not treat the position of the beacon in the generated artwork as exact geographic data. No fabricated worldwide client markers, Microsoft affiliation or official endorsement.
+Keep essential text and navigation outside the canvas and fully accessible. Provide the original optimized static artwork for users with reduced motion, unsupported graphics or lower-powered devices. Avoid blocking page load if 3D content fails. Don't use a different person's portrait; use only Sang N's supplied authentic portrait if available.
+
+COMPOSITION
+Desktop: text-led hero on the left; globe on the right. The artwork includes dark negative space at left, although the violet module extends into the central region. Protect the headline with layout separation or a restrained dark overlay as needed. Use accessible HTML for all copy and controls; don't embed headline text into the image.
+Mobile: show the professional identity and primary action first, followed by the globe artwork or responsive static illustration. Ensure actual headings and buttons stay legible and no important visual or text is accidentally cropped. Provide intentional aspect-ratio handling.
+If the original WebP is insufficient for a particular responsive crop, use a separate appropriate crop; don't stretch the image.
+
+HOMEPAGE CONTENT ORDER
+1. Hero: identity, positioning, concise introduction, project and architecture calls to action.
+2. Evidence of impact: first show 7+ years of experience, then selected verified-by-user achievements; choose a compact, clear group rather than showing all metrics in the hero.
+3. Capabilities: Power Platform and C#/.NET equal in weight, connected to Azure, AI, APIs, data and enterprise governance. Use the structured capability map in content/expertise.json; render an accessible text/card map as the static fallback.
+4. Featured projects: Enterprise Power Platform Solution; ASP.NET Core & REST API Engineering; Enterprise AI & Agent Engineering; Intelligent Invoice Automation; Enterprise API Integration; Enterprise ALM & DevOps. Display only case studies ready for publication. Link to the full Projects page with all 13 cases when complete.
+5. Technical approach: an accessible short illustration of architecture, integration, delivery and continuous optimization. Do not claim any unverified process as historical fact.
+6. Career snapshot: Opus Solution, Trucell, MLTech Soft, and independent consulting, using accurate historical titles, dates and overlaps from the profile.
+7. Contact: clear invitation to discuss enterprise application, cloud, AI or integration needs. Show only approved public contact details.
+
+ACHIEVEMENT COPY
+7+ years — enterprise software development and solution architecture.
+1,500+ users — supported by the Power Automate and Dataverse solution.
+35% performance improvement — ASP.NET Core applications and REST APIs across enterprise systems.
+45% reduction in manual workflows — Azure OpenAI and Copilot Studio applications and agents.
+80% invoice processing time reduction — Power Automate, custom connectors and AI Builder.
+12 seconds to under 2 seconds — Power BI dashboard loading time.
+Zero downtime — reported outcome of monthly multi-region releases using Azure DevOps ALM.
+Use a small selection of these on Home, preserving the exact reported meanings. Never imply all figures belong to one project, concurrent users, a blanket uptime SLA or measurement methods not supplied. Avoid publishing unverified performance methodology.
+
+IMPLEMENTATION NOTES
+Follow docs/portfolio-v2-visual-direction.txt. Design for original visual identity and navigation, responsive layout, keyboard access, contrast, reduced motion, fast first paint, responsive optimized images, and lazy loading of optional heavy visualizations.
+Use existing content files as the factual source. Do not infer clients, project implementations, new certifications, locations, contact details or availability. The rate is not public homepage copy by default.
+The artwork and this document are design references; they are not the finished website or a mandate for a particular framework.

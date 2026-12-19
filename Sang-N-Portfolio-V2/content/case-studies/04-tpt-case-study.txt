@@ -1,0 +1,59 @@
+Tasken Project Tracker
+Connected project management within the Microsoft 365 digital workplace
+
+Evidence: Company/product context; individual project contribution not established.
+Category: Microsoft 365 & Digital Workplace
+Company: Opus Solution
+Technologies: Microsoft 365; SharePoint Online; Outlook
+
+PROJECT CARD SUMMARY
+A unified project and task management product in the Microsoft 365 ecosystem, connecting task ownership, project schedules, progress visibility, documents and departmental collaboration.
+
+OVERVIEW
+Tasken Project Tracker is an enterprise productivity product from Opus Solution. The supplied product material describes a centralized management environment for departmental operations and project-based work. Teams can coordinate assignments, deadlines, scheduling, project documentation, progress reporting and organizational collaboration within the Microsoft 365 ecosystem, including SharePoint Online and Outlook.
+
+BUSINESS CHALLENGE
+Organizations often manage tasks and projects across disconnected spreadsheets, emails, messaging tools and document locations. This fragmentation makes it harder to identify task ownership, track dependencies and deadlines, maintain project documentation and gain a consistent view of progress. The business need is a structured environment where employees, project leads and management can access relevant information and coordinate execution.
+
+SOLUTION
+Tasken provides an integrated project and task management experience that brings planning, assignment, scheduling, documentation and reporting capabilities together. Multiple project views support different planning needs, while role- and responsibility-based access helps manage information. Document and collaboration capabilities connect project work with the organization's Microsoft 365 environment.
+
+KEY FUNCTIONAL CAPABILITIES
+- Project and task management: Organize projects, assign work, establish priorities and manage deadlines.
+- Project planning: View schedules, dependencies, milestones and progress through Gantt charts, calendars and Kanban boards.
+- Document management: Associate and access project-related files and documentation in a centralized environment.
+- Progress reporting: Provide visibility into project status, task completion and departmental work.
+- Microsoft 365 collaboration: Connect project activities with the existing digital workplace, including the documented SharePoint Online and Outlook ecosystem.
+- Access and permissions: Support controlled access to relevant information according to organizational responsibilities.
+
+CONCEPTUAL FUNCTIONAL ARCHITECTURE
+Management, project leads and team members access a unified task and project management experience.
+The functional layer groups task assignment, project scheduling, progress reporting, documents and files, milestones and priorities, and access and permissions.
+The Microsoft 365 ecosystem, including SharePoint Online and Outlook, forms the documented product context for information, collaboration and task connectivity.
+The diagram shows functional and ecosystem relationships, not exact data flows, data stores or application deployment.
+
+Architecture caption: Conceptual view of capabilities documented in the supplied Tasken product material. Specific technology framework, storage implementation, APIs, synchronization mechanisms, permission model implementation and deployment topology were not provided.
+
+ENGINEERING PERSPECTIVE
+Enterprise productivity applications need more than attractive dashboards. They must represent structured business information, relationships between projects and tasks, changing schedules, collaboration needs, access permissions and progress visibility consistently across different organizational roles.
+This case illustrates how specialized business applications can extend the capabilities of a Microsoft 365 digital workplace. Relevant architectural considerations include stable data models, clear role and responsibility boundaries, maintainable integration points, permissions, document lifecycle and consistent task status across views. These are general engineering considerations, not claims about Tasken's internal implementation.
+
+DOCUMENTED PRODUCT VALUE
+- Greater visibility into project progress.
+- Clearer task ownership and responsibilities.
+- More structured communication and team coordination.
+- Centralized project information and documentation.
+- Reduced reliance on disconnected project management tools.
+These are qualitative intended benefits described in the supplied material. They are not independently measured outcomes.
+No project-specific verified user count, time savings, completion percentage, performance benchmark, or adoption figures were supplied. Numbers visible in product demonstrations or marketing screenshots must not be treated as Sang N's project outcomes.
+
+VISUAL ASSET CAPTIONS
+Hero: Original conceptual illustration of project planning and connected team collaboration; not the Tasken user interface, an Opus Solution office photograph, or actual product evidence.
+Hero alt text: A project team collaborating around a conference table with conceptual schedule bars, task checklists, document files and team progress symbols.
+Architecture: Conceptual view of capabilities documented in the supplied Tasken product material. Specific technology framework, storage implementation, APIs, synchronization mechanisms, permission model implementation and deployment topology were not provided.
+Architecture alt text: Management, project leads and team members connect to unified project and task management capabilities, including task assignment, scheduling, progress reporting, documents, milestones, priorities and access permissions, within a Microsoft 365 ecosystem that includes SharePoint Online and Outlook.
+
+SUPPLIED PUBLIC REFERENCES
+https://tasken.io/en/products/project-management/project-tracker
+https://marketplace.microsoft.com/en-ca/product/opus.tasken-pms
+Source context: supplied project/company material; links and claims have not been independently reverified in this consolidation.

@@ -1,0 +1,61 @@
+Safety Reporting System
+AI-assisted detection, connected incident reporting and industrial safety analytics
+
+Evidence: Company/product context; individual project contribution not established.
+Category: AI & Intelligent Automation
+Company: MLTech Soft
+Client (company-reported): Unilever
+Technologies: Computer Vision; AI-Assisted Detection; Microsoft Azure; Power BI; Android & iOS Mobile Applications; Offline Data Synchronization
+
+PROJECT CARD SUMMARY
+A mobile-first industrial safety platform connecting employee-generated incident reports, AI-assisted camera detection, supervisor notifications and centralized Azure and Power BI reporting.
+
+OVERVIEW
+MLTech Soft's Safety Reporting System was developed for Unilever's manufacturing facilities to modernize incident reporting and safety information management. The project connects factory employees, safety supervisors, intelligent camera systems and centralized analytics. Mobile reporting and offline capture make it possible to record safety concerns even when connectivity is unreliable, while computer vision complements human-generated reports by identifying selected potential hazards.
+
+BUSINESS CHALLENGE
+Industrial facilities need accessible reporting and timely communication about unsafe actions, unsafe conditions and near-miss events. Fragmented reports across email, messaging and verbal communication can limit management visibility and delay follow-up. Inconvenient reporting and unreliable connectivity create further obstacles. Disconnected data also makes recurring incident patterns harder to analyze.
+
+SOLUTION
+The platform provides a cross-platform mobile reporting experience on Android and iOS. Employees can submit descriptions, photographs and location information, including through offline capture when connectivity is interrupted. Locally captured information can synchronize when connectivity is restored.
+AI-assisted cameras use computer vision to identify selected potential safety concerns, including missing personal protective equipment and proximity to hazardous areas. Notifications support supervisor awareness and follow-up. Azure provides cloud infrastructure for central incident information, while Power BI supports operational analytics.
+
+KEY FUNCTIONAL CAPABILITIES
+- Mobile incident reporting: Record unsafe actions, unsafe conditions and near-miss events.
+- Offline reporting: Capture records locally and synchronize when connectivity becomes available.
+- AI-assisted detection: Camera-based recognition of selected potential PPE and hazard conditions.
+- Safety notifications: Deliver alerts to supervisors for awareness and follow-up.
+- Centralized incident information: Consolidate reports and relevant detection data for management visibility.
+- Safety analytics: Power BI reporting on incident categories, patterns and operational safety trends.
+- Cross-platform access: Mobile reporting on Android and iOS.
+
+CONCEPTUAL TECHNICAL ARCHITECTURE
+1. Factory employees use the mobile application to document incidents, including descriptions, photos and location information.
+2. Offline data capture supports records during connectivity interruptions, with synchronization when connectivity returns.
+3. Intelligent cameras and computer vision provide a complementary path for identifying selected potential PPE and hazard concerns.
+4. Microsoft Azure supports centralized incident information and associated application capabilities.
+5. Safety alerts notify supervisors, while Power BI supports incident trend analysis and management reporting.
+
+Architecture caption: Conceptual view of capabilities documented in the supplied MLTech Soft case study; not a verified production topology. The specific AI model, vision service, inference location, integration endpoints, data storage engine, notification service, security implementation and runtime architecture are not established by the supplied material.
+
+ENGINEERING PERSPECTIVE
+This solution illustrates the convergence of human-generated reports and automated detection into centralized operational information. Cross-platform and offline capabilities help address industrial connectivity constraints. Notifications and reporting can support more responsive management processes, without relying solely on automated detection.
+Relevant design considerations for this type of system include offline data integrity, synchronization reliability, camera detection limitations, false positives and negatives, human review, privacy and access controls. These are engineering considerations, not claims about specific production safeguards. AI-assisted detections are not proof of an incident or a substitute for established safety procedures and appropriate human oversight.
+
+REPORTED PROJECT OUTCOMES
+1,000+ factory employees: The supplied company case study reports support for more than 1,000 factory employees.
+24/7 operational support: The supplied case study describes continuous safety reporting across industrial environments; this is not a measured uptime SLA or a guarantee that alerts always arrive in real time.
+5+ years of operation: The supplied company case study reports more than five years of operational use at Unilever. This is project history, not Sang N's individual employment tenure.
+Proactive hazard identification: AI-assisted detection supplements employee reporting for selected potential concerns.
+Centralized visibility: Consolidated information supports incident monitoring and operational reporting.
+Data-driven management: Power BI helps management explore trends and recurring concerns.
+
+VISUAL ASSET CAPTIONS
+Hero: Conceptual illustration of industrial safety reporting and AI-assisted camera recognition; not a photograph of Unilever facilities or an actual detection output.
+Hero alt text: Safety supervisor using a rugged smartphone in a manufacturing facility, with conceptual camera-based recognition outlines and incident reporting and analytics symbols.
+Architecture: Conceptual view of capabilities documented in the supplied MLTech Soft case study; not a verified production topology. The specific AI model, vision service, inference location, integration endpoints, data storage engine, notification service, security implementation and runtime architecture are not established by the supplied material.
+Architecture alt text: Employees submit mobile incident reports with offline data capture and synchronization, while intelligent cameras feed computer vision detection; the two conceptual pathways connect to centralized Azure-supported incident information, supervisor notifications and Power BI reporting.
+
+SUPPLIED PUBLIC REFERENCES
+https://mltechsoft.com/portfolio/safety-reporting-system/
+Source context: supplied project/company material; links and claims have not been independently reverified in this consolidation.

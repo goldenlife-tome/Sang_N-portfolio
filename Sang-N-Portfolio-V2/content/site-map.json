@@ -1,0 +1,132 @@
+{
+  "pageCount": 20,
+  "status": "proposed implementation routes; not live pages",
+  "pages": [
+    {
+      "title": "Home",
+      "path": "/",
+      "description": "Professional identity, reported achievements, capability overview and featured work"
+    },
+    {
+      "title": "About",
+      "path": "/about",
+      "description": "Professional summary, background and engineering approach"
+    },
+    {
+      "title": "Expertise",
+      "path": "/expertise",
+      "description": "Accessible map of Power Platform, C#/.NET and complementary capabilities"
+    },
+    {
+      "title": "Projects",
+      "path": "/projects",
+      "description": "Searchable or filterable case study index"
+    },
+    {
+      "title": "Experience",
+      "path": "/experience",
+      "description": "Employment history with supplied dates and overlaps"
+    },
+    {
+      "title": "Architecture Lab",
+      "path": "/architecture",
+      "description": "Conceptual architecture gallery and optional local simulations"
+    },
+    {
+      "title": "Contact",
+      "path": "/contact",
+      "description": "Contact invitation; approved links only; no fabricated contact details"
+    },
+    {
+      "title": "Maintenance Management System",
+      "path": "/projects/maintenance-management-system",
+      "description": "Connected industrial maintenance through offline-capable enterprise software",
+      "projectId": "01",
+      "reviewStatus": "draft-review-required"
+    },
+    {
+      "title": "Safety Reporting System",
+      "path": "/projects/safety-reporting-system",
+      "description": "AI-assisted detection, connected incident reporting and industrial safety analytics",
+      "projectId": "02",
+      "reviewStatus": "draft-review-required"
+    },
+    {
+      "title": "Marine Pilot Management System",
+      "path": "/projects/marine-pilot-management-system",
+      "description": "Engineering reliability for maritime operations",
+      "projectId": "03",
+      "reviewStatus": "draft-review-required"
+    },
+    {
+      "title": "Tasken Project Tracker",
+      "path": "/projects/tasken-project-tracker",
+      "description": "Connected project management within the Microsoft 365 digital workplace",
+      "projectId": "04",
+      "reviewStatus": "draft-review-required"
+    },
+    {
+      "title": "Microsoft 365 Modern Workplace",
+      "path": "/projects/microsoft-365-modern-workplace",
+      "description": "Connected people, enterprise information and intelligent business workflows",
+      "projectId": "05",
+      "reviewStatus": "draft-review-required"
+    },
+    {
+      "title": "Enterprise Microsoft Cloud & Integration",
+      "path": "/projects/enterprise-microsoft-cloud-integration",
+      "description": "Connecting enterprise applications, cloud services, business processes and data",
+      "projectId": "06",
+      "reviewStatus": "draft-review-required"
+    },
+    {
+      "title": "Enterprise Power Platform Solution",
+      "path": "/projects/enterprise-power-platform",
+      "description": "Enterprise automation powered by a structured business data architecture",
+      "projectId": "07",
+      "reviewStatus": "draft-review-required"
+    },
+    {
+      "title": "Intelligent Invoice Automation",
+      "path": "/projects/intelligent-invoice-automation",
+      "description": "Transforming manual document processing into connected, automated business workflows",
+      "projectId": "08",
+      "reviewStatus": "draft-review-required"
+    },
+    {
+      "title": "Power BI Performance Engineering",
+      "path": "/projects/power-bi-performance",
+      "description": "Optimizing analytics responsiveness for a more efficient business intelligence experience",
+      "projectId": "09",
+      "reviewStatus": "draft-review-required"
+    },
+    {
+      "title": "Enterprise API Integration",
+      "path": "/projects/enterprise-api-integration",
+      "description": "Connecting enterprise business platforms through Azure Functions and custom APIs",
+      "projectId": "10",
+      "reviewStatus": "draft-review-required"
+    },
+    {
+      "title": "Enterprise ALM & DevOps",
+      "path": "/projects/enterprise-alm-devops",
+      "description": "Coordinated multi-region enterprise releases with operational continuity",
+      "projectId": "11",
+      "reviewStatus": "draft-review-required"
+    },
+    {
+      "title": "ASP.NET Core & REST API Engineering",
+      "path": "/projects/aspnet-core-rest-api-engineering",
+      "description": "Scalable backend services and enterprise application performance",
+      "projectId": "12",
+      "reviewStatus": "draft-review-required"
+    },
+    {
+      "title": "Enterprise AI & Agent Engineering",
+      "path": "/projects/enterprise-ai-agent-engineering",
+      "description": "Intelligent agents and AI-powered business applications",
+      "projectId": "13",
+      "reviewStatus": "draft-review-required"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+Enterprise ALM & DevOps
+Coordinated multi-region enterprise releases with operational continuity
+
+Evidence: Achievement reported by Sang N; not independently verified.
+Category: Enterprise ALM & DevOps
+Technologies: Azure DevOps
+
+PROJECT CARD SUMMARY
+Designed an Azure DevOps application lifecycle management approach enabling monthly multi-region releases with zero downtime, demonstrating an architecture perspective that extends beyond development to ongoing enterprise software delivery.
+
+PROJECT OVERVIEW
+I designed an Azure DevOps application lifecycle management (ALM) approach that enabled monthly multi-region releases with zero downtime. This achievement demonstrates my ability to extend enterprise solution architecture beyond application development, addressing release coordination, deployment consistency, maintainability and operational continuity.
+
+The case study presents the reported release outcome and my contribution to ALM design. It does not assert any specific production environment, deployment mechanism, infrastructure configuration or release pipeline beyond the stated use of Azure DevOps.
+
+BUSINESS CHALLENGE
+Enterprise applications evolve over time, requiring organizations to make changes without unnecessarily disrupting business operations. This creates a need for repeatable release practices, release readiness checks, coordination across deployment targets, maintainable change processes and attention to operational continuity. These are general challenges associated with enterprise ALM and release engineering.
+
+SOLUTION APPROACH
+Design an application lifecycle management approach around Azure DevOps, supporting regular release coordination across multiple regions.
+
+An illustrative lifecycle begins with preparation of an application change, followed by validation and release coordination before regional deployments. The actual project pipeline and deployment sequence were not supplied; the accompanying diagram is a conceptual explanation rather than documentation of the implemented process.
+
+MY ROLE AND CONTRIBUTIONS
+- Designed the Azure DevOps ALM approach.
+- Enabled a monthly release cadence across multiple regions.
+- Supported the reported zero-downtime release outcome.
+
+ENGINEERING PERSPECTIVE
+Enterprise ALM treats application changes as part of a managed lifecycle. Relevant engineering considerations include:
+- Source control and change management: version changes and maintain traceability.
+- Environment strategies: consider appropriate separation of development, validation and production responsibilities.
+- Release validation: establish suitable readiness checks before deployment.
+- CI/CD: consider repeatable, automated delivery processes suited to the application and its dependencies.
+- Release coordination: account for dependencies, release order and regional operational requirements.
+- Operational continuity: plan for availability requirements and potential disruption.
+- Monitoring and recovery: consider post-release observation, recovery procedures and rollback options.
+- Governance: establish ownership, access controls, and appropriate approval and deployment responsibilities.
+
+My broader professional Power Platform ALM experience includes managed solutions, environment strategies, solution layering and automated CI/CD. These are relevant capabilities, not confirmed details of how this project was implemented. The actual use of specific branching strategies, approvals, automated tests, deployment stages, managed solutions, service connections, monitoring tools, blue-green deployments, canary releases, rolling deployments, rollback mechanisms or Azure hosting services was not supplied.
+
+CONCEPTUAL TECHNICAL ARCHITECTURE
+The conceptual architecture illustrates a generic release lifecycle:
+1. Development: prepare a change.
+2. Validation: check release readiness.
+3. Release coordination: Azure DevOps.
+4. Illustrative regional deployment targets: Region A, Region B and Other regions.
+
+The arrows represent an illustrative relationship between stages. The regional nodes are examples, not actual locations, an actual region count, separate production environments, a deployment order or evidence of parallel deployment. The reported outcome is shown separately from the conceptual lifecycle. No exact pipeline implementation is implied.
+
+REPORTED OUTCOME
+Monthly multi-region releases with zero downtime.
+Source: Sang N's updated professional profile.
+Zero downtime refers to the reported releases and does not establish a particular observation period, independently validated availability level, overall system uptime, SLA, a permanent guarantee or a 100% availability claim. No deployment counts, release lead time, duration, outage monitoring method, cost savings or additional quantitative results were provided.
+
+BUSINESS VALUE
+The stated achievement demonstrates an ability to design repeatable enterprise release practices while supporting operational continuity. Potential benefits of a sustainable ALM strategy include easier coordination of changes, more predictable delivery, maintainability and reduced release disruption. These are qualitative objectives, not separately measured project outcomes.
+
+VISUAL ASSET CAPTIONS
+Hero: Original conceptual illustration of a continuous application delivery lifecycle and interconnected regional release destinations. Not an actual deployment pipeline, customer infrastructure or map of production regions.
+Hero alt text: A glowing blue globe surrounded by a curved emerald and azure delivery pathway connecting five translucent glass symbols representing development, validation, application packaging, deployment and lifecycle continuity.
+Architecture: Conceptual Azure DevOps lifecycle from development through validation and release coordination to illustrative regional targets. The reported monthly multi-region release outcome is shown below; actual pipeline steps and locations were not supplied.
+Architecture alt text: Development connects to Validation, then Release coordination using Azure DevOps. The diagram branches to Region A, Region B and Other regions, all explicitly illustrative, and states the reported outcome of monthly multi-region releases with zero downtime.

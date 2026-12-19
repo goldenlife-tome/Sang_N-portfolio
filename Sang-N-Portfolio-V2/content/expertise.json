@@ -1,0 +1,112 @@
+{
+  "heading": "Professional expertise architecture",
+  "title": "Power Platform & C#/.NET Architect",
+  "description": "Bridging low-code innovation with full-code engineering.",
+  "scope": "Professional capabilities, not a production topology or proof that every technology was employed in any one case study.",
+  "foundations": [
+    {
+      "id": "power-platform",
+      "name": "Power Platform",
+      "color": "#A78BFA",
+      "skills": [
+        "Power Apps (Canvas and Model-Driven)",
+        "Power Automate cloud flows and desktop RPA",
+        "Dataverse schemas, permissions, rules, APIs and plugins",
+        "AI Builder and Copilot Studio",
+        "Custom connectors and backend extensibility"
+      ]
+    },
+    {
+      "id": "dotnet",
+      "name": "C#/.NET & Backend Engineering",
+      "color": "#818CF8",
+      "skills": [
+        "C#, .NET, .NET Core and .NET Framework",
+        "ASP.NET and ASP.NET Core",
+        "Entity Framework Core",
+        "REST APIs and JSON",
+        "Custom web applications, backend services and relational data models"
+      ]
+    }
+  ],
+  "connectingCapabilities": [
+    {
+      "id": "azure",
+      "name": "Azure Cloud",
+      "color": "#38BDF8",
+      "skills": [
+        "Azure Functions",
+        "Logic Apps",
+        "Serverless applications",
+        "Cloud-native services"
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI & Intelligent Automation",
+      "color": "#2DD4BF",
+      "skills": [
+        "Azure OpenAI",
+        "Copilot Studio",
+        "AI agents",
+        "AI Builder",
+        "LLM APIs",
+        "Microsoft 365 Copilot"
+      ]
+    },
+    {
+      "id": "integration",
+      "name": "API & Enterprise Integration",
+      "color": "#67E8F9",
+      "skills": [
+        "REST APIs",
+        "Custom connectors",
+        "Microsoft Graph",
+        "Oracle ERP",
+        "Stripe",
+        "HubSpot",
+        "Jira"
+      ]
+    },
+    {
+      "id": "data",
+      "name": "Data & Analytics Engineering",
+      "color": "#FACC6B",
+      "skills": [
+        "SQL Server",
+        "Microsoft Fabric",
+        "Snowflake",
+        "Power BI",
+        "DAX",
+        "DirectQuery",
+        "Data synchronization"
+      ]
+    },
+    {
+      "id": "devops",
+      "name": "ALM, DevOps & Governance",
+      "color": "#4ADE80",
+      "skills": [
+        "Azure DevOps",
+        "GitHub",
+        "CI/CD",
+        "Managed solutions",
+        "Environment strategies",
+        "Security and governance"
+      ]
+    },
+    {
+      "id": "m365",
+      "name": "Microsoft 365 & Digital Workplace",
+      "color": "#A9B9CC",
+      "skills": [
+        "SharePoint Online",
+        "Microsoft Teams",
+        "Outlook",
+        "Document management",
+        "Intranets and permissions"
+      ]
+    }
+  ],
+  "rendering": "Equal visual weight for both foundations. Show supporting capabilities as a responsive semantic card/list map. No external services or separate raster expertise diagram required."
+}

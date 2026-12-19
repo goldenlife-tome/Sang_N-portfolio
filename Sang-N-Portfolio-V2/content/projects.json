@@ -1,0 +1,691 @@
+{
+  "schemaVersion": 1,
+  "description": "Authoritative project route, asset, source and evidence index for implementation. All entries are drafts requiring review before publication.",
+  "featuredOrder": [
+    "07",
+    "12",
+    "13",
+    "08",
+    "10",
+    "11"
+  ],
+  "projects": [
+    {
+      "id": "01",
+      "title": "Maintenance Management System",
+      "subtitle": "Connected industrial maintenance through offline-capable enterprise software",
+      "category": "Enterprise Applications & Cloud Engineering",
+      "secondaryCategories": [
+        "Data & Analytics",
+        "Industrial Digital Transformation"
+      ],
+      "route": "/projects/maintenance-management-system",
+      "contentFile": "content/case-studies/01-mms-case-study.txt",
+      "summary": "An offline-capable enterprise maintenance platform connecting work orders, inventory, maintenance planning and operational analytics across industrial manufacturing facilities.",
+      "accent": "#38BDF8",
+      "technologies": [
+        "Microsoft Azure",
+        "Power BI",
+        "Progressive Web Application (PWA)",
+        "Offline Data Synchronization",
+        "Cloud Integration"
+      ],
+      "capabilityTags": [],
+      "company": "MLTech Soft",
+      "client": "Unilever",
+      "role": null,
+      "evidence": {
+        "type": "company-or-product-reported",
+        "label": "Company/product context; individual project contribution not established.",
+        "reviewStatus": "draft-review-required",
+        "reviewRequirement": "Hold for personal-scope and disclosure review before presenting as individual portfolio work."
+      },
+      "reportedOutcome": "100+ maintenance personnel supported; company-reported",
+      "sourceLinks": [
+        "https://mltechsoft.com/portfolio/maintenance-management-system/"
+      ],
+      "hero": {
+        "path": "/assets/01-maintenance/01-mms-hero.webp",
+        "alt": "Industrial technician using a rugged tablet beside manufacturing equipment, with conceptual work-order, inventory, synchronization and analytics elements.",
+        "caption": "Conceptual illustration of connected industrial maintenance workflows; not a photograph of Unilever facilities or personnel."
+      },
+      "architecture": {
+        "path": "/assets/01-maintenance/01-mms-architecture.webp",
+        "alt": "Maintenance personnel access a Progressive Web App with offline local capture; connected synchronization links to an Azure-supported central application for work orders, inventory and maintenance planning; Power BI provides reporting.",
+        "caption": "Conceptual view of capabilities documented in the supplied MLTech Soft case study; not a verified production topology. Specific Azure services, data storage engine, frontend/backend framework, synchronization algorithms, authentication implementation and integration endpoints were not provided."
+      },
+      "demo": null,
+      "featuredOrder": null
+    },
+    {
+      "id": "02",
+      "title": "Safety Reporting System",
+      "subtitle": "AI-assisted detection, connected incident reporting and industrial safety analytics",
+      "category": "AI & Intelligent Automation",
+      "secondaryCategories": [
+        "Enterprise Applications",
+        "Cloud Architecture",
+        "Data & Analytics"
+      ],
+      "route": "/projects/safety-reporting-system",
+      "contentFile": "content/case-studies/02-srs-case-study.txt",
+      "summary": "A mobile-first industrial safety platform connecting employee-generated incident reports, AI-assisted camera detection, supervisor notifications and centralized Azure and Power BI reporting.",
+      "accent": "#2DD4BF",
+      "technologies": [
+        "Computer Vision",
+        "AI-Assisted Detection",
+        "Microsoft Azure",
+        "Power BI",
+        "Android & iOS Mobile Applications",
+        "Offline Data Synchronization"
+      ],
+      "capabilityTags": [],
+      "company": "MLTech Soft",
+      "client": "Unilever",
+      "role": null,
+      "evidence": {
+        "type": "company-or-product-reported",
+        "label": "Company/product context; individual project contribution not established.",
+        "reviewStatus": "draft-review-required",
+        "reviewRequirement": "Hold for personal-scope and disclosure review before presenting as individual portfolio work."
+      },
+      "reportedOutcome": "1,000+ factory employees supported; company-reported",
+      "sourceLinks": [
+        "https://mltechsoft.com/portfolio/safety-reporting-system/"
+      ],
+      "hero": {
+        "path": "/assets/02-safety/02-srs-hero.webp",
+        "alt": "Safety supervisor using a rugged smartphone in a manufacturing facility, with conceptual camera-based recognition outlines and incident reporting and analytics symbols.",
+        "caption": "Conceptual illustration of industrial safety reporting and AI-assisted camera recognition; not a photograph of Unilever facilities or an actual detection output."
+      },
+      "architecture": {
+        "path": "/assets/02-safety/02-srs-architecture.webp",
+        "alt": "Employees submit mobile incident reports with offline data capture and synchronization, while intelligent cameras feed computer vision detection; the two conceptual pathways connect to centralized Azure-supported incident information, supervisor notifications and Power BI reporting.",
+        "caption": "Conceptual view of capabilities documented in the supplied MLTech Soft case study; not a verified production topology. The specific AI model, vision service, inference location, integration endpoints, data storage engine, notification service, security implementation and runtime architecture are not established by the supplied material."
+      },
+      "demo": null,
+      "featuredOrder": null
+    },
+    {
+      "id": "03",
+      "title": "Marine Pilot Management System",
+      "subtitle": "Engineering reliability for maritime operations",
+      "category": "Enterprise Software Engineering & Maintenance",
+      "secondaryCategories": [
+        "Operational Support",
+        "Software Quality",
+        "System Reliability"
+      ],
+      "route": "/projects/marine-pilot-management-system",
+      "contentFile": "content/case-studies/03-mpms-case-study.txt",
+      "summary": "Ongoing engineering support for an existing maritime enterprise platform, combining issue resolution, architecture and performance reviews, software upgrades, security patching, monitoring and system enhancement.",
+      "accent": "#67E8F9",
+      "technologies": [],
+      "capabilityTags": [
+        "Application Maintenance",
+        "Technical Support",
+        "Architecture Review",
+        "Code Review",
+        "Performance Review",
+        "Security Patching",
+        "System Monitoring",
+        "Technical Documentation"
+      ],
+      "company": "MLTech Soft",
+      "client": "PSA Marine",
+      "role": null,
+      "evidence": {
+        "type": "company-or-product-reported",
+        "label": "Company/product context; individual project contribution not established.",
+        "reviewStatus": "draft-review-required",
+        "reviewRequirement": "Hold for personal-scope and disclosure review before presenting as individual portfolio work."
+      },
+      "reportedOutcome": "Qualitative reliability and maintenance benefits; company-reported",
+      "sourceLinks": [
+        "https://mltechsoft.com/portfolio/marine-pilot-management-system/"
+      ],
+      "hero": {
+        "path": "/assets/03-marine/03-mpms-hero.webp",
+        "alt": "Maritime operations professional using a tablet beside a vessel wheelhouse in a commercial harbor, with conceptual scheduling, credential, security and system-health symbols.",
+        "caption": "Conceptual maritime operations illustration emphasizing dependable software, scheduling and professional records. Not a photograph of PSA Marine vessels, personnel, or an actual application interface."
+      },
+      "architecture": {
+        "path": "/assets/03-marine/03-mpms-architecture.webp",
+        "alt": "Existing enterprise platform capabilities include pilot scheduling, licensing records, certifications and training history; ongoing engineering support covers issue resolution, quarterly reviews, code and performance reviews, software updates, security patching, monitoring, documentation and enhancements.",
+        "caption": "Conceptual capability map based on the supplied company case study. The underlying technology stack is not specified; this is not a verified production architecture."
+      },
+      "demo": null,
+      "featuredOrder": null
+    },
+    {
+      "id": "04",
+      "title": "Tasken Project Tracker",
+      "subtitle": "Connected project management within the Microsoft 365 digital workplace",
+      "category": "Microsoft 365 & Digital Workplace",
+      "secondaryCategories": [
+        "Enterprise Applications",
+        "Business Process Management"
+      ],
+      "route": "/projects/tasken-project-tracker",
+      "contentFile": "content/case-studies/04-tpt-case-study.txt",
+      "summary": "A unified project and task management product in the Microsoft 365 ecosystem, connecting task ownership, project schedules, progress visibility, documents and departmental collaboration.",
+      "accent": "#A9B9CC",
+      "technologies": [
+        "Microsoft 365",
+        "SharePoint Online",
+        "Outlook"
+      ],
+      "capabilityTags": [
+        "Task Management",
+        "Project Scheduling",
+        "Document Management",
+        "Progress Reporting",
+        "Enterprise Collaboration",
+        "Access & Permissions"
+      ],
+      "company": "Opus Solution",
+      "client": null,
+      "role": null,
+      "evidence": {
+        "type": "company-or-product-reported",
+        "label": "Company/product context; individual project contribution not established.",
+        "reviewStatus": "draft-review-required",
+        "reviewRequirement": "Hold for personal-scope and disclosure review before presenting as individual portfolio work."
+      },
+      "reportedOutcome": "Qualitative product capabilities and intended benefits",
+      "sourceLinks": [
+        "https://tasken.io/en/products/project-management/project-tracker",
+        "https://marketplace.microsoft.com/en-ca/product/opus.tasken-pms"
+      ],
+      "hero": {
+        "path": "/assets/04-tasken/04-tpt-hero.webp",
+        "alt": "A project team collaborating around a conference table with conceptual schedule bars, task checklists, document files and team progress symbols.",
+        "caption": "Original conceptual illustration of project planning and connected team collaboration; not the Tasken user interface, an Opus Solution office photograph, or actual product evidence."
+      },
+      "architecture": {
+        "path": "/assets/04-tasken/04-tpt-architecture.webp",
+        "alt": "Management, project leads and team members connect to unified project and task management capabilities, including task assignment, scheduling, progress reporting, documents, milestones, priorities and access permissions, within a Microsoft 365 ecosystem that includes SharePoint Online and Outlook.",
+        "caption": "Conceptual view of capabilities documented in the supplied Tasken product material. Specific technology framework, storage implementation, APIs, synchronization mechanisms, permission model implementation and deployment topology were not provided."
+      },
+      "demo": null,
+      "featuredOrder": null
+    },
+    {
+      "id": "05",
+      "title": "Microsoft 365 Modern Workplace",
+      "subtitle": "Connected people, enterprise information and intelligent business workflows",
+      "category": "Microsoft 365 & Digital Workplace",
+      "secondaryCategories": [
+        "Enterprise Applications",
+        "Business Process Automation",
+        "Information Governance"
+      ],
+      "route": "/projects/microsoft-365-modern-workplace",
+      "contentFile": "content/case-studies/05-mw-case-study.txt",
+      "summary": "A connected Microsoft 365 digital workplace bringing together SharePoint intranets, departmental information, document governance, collaboration and automated business workflows.",
+      "accent": "#A9B9CC",
+      "technologies": [
+        "SharePoint Online",
+        "Microsoft 365",
+        "Microsoft Teams",
+        "Outlook",
+        "Exchange Online",
+        "OneDrive",
+        "Power Automate"
+      ],
+      "capabilityTags": [
+        "Enterprise Intranet",
+        "Document Management",
+        "Department Portals",
+        "Collaboration",
+        "Automated Approvals",
+        "Information Governance"
+      ],
+      "company": "Opus Solution",
+      "client": null,
+      "role": "Full-Stack M365 Developer at Opus Solution (employment context)",
+      "evidence": {
+        "type": "employment-experience",
+        "label": "Employment experience and company/product context; not an assertion of ownership of every capability.",
+        "reviewStatus": "draft-review-required",
+        "reviewRequirement": "Review employment scope, attribution and permission before release."
+      },
+      "reportedOutcome": "Qualitative digital workplace benefits; no supplied numerical result",
+      "sourceLinks": [
+        "https://tasken.io/en/products/modern-workplace",
+        "https://o365.vn/our-product/intranet-portal/"
+      ],
+      "hero": {
+        "path": "/assets/05-workplace/05-mw-hero.webp",
+        "alt": "Employees collaborating in a modern connected office with translucent symbols for intranet portals, documents, messaging, email and approval workflows.",
+        "caption": "Original conceptual illustration of people, enterprise information and connected digital workplace services. Not an actual Tasken interface, client site or Opus Solution office photograph."
+      },
+      "architecture": {
+        "path": "/assets/05-workplace/05-mw-architecture.webp",
+        "alt": "Employees, departments and management access workplace capabilities including corporate intranet, department portals, document management, business applications, approvals and requests, and announcements, connected to SharePoint Online, Microsoft Teams, Outlook and Exchange, OneDrive and Power Automate, with cross-cutting governance.",
+        "caption": "Conceptual digital workplace architecture based on the supplied product material and professional experience. Connections illustrate capability relationships, not physical deployments, exact system interfaces or production data flows."
+      },
+      "demo": null,
+      "featuredOrder": null
+    },
+    {
+      "id": "06",
+      "title": "Enterprise Microsoft Cloud & Integration",
+      "subtitle": "Connecting enterprise applications, cloud services, business processes and data",
+      "category": "Azure Cloud & Enterprise Integration",
+      "secondaryCategories": [
+        "Power Platform",
+        "Data Engineering",
+        "Microsoft 365"
+      ],
+      "route": "/projects/enterprise-microsoft-cloud-integration",
+      "contentFile": "content/case-studies/06-tms-case-study.txt",
+      "summary": "Enterprise cloud and integration engineering connecting Microsoft 365 and Power Platform applications with Azure, REST APIs, backend services and SQL databases to support automated business processes and reliable information exchange.",
+      "accent": "#38BDF8",
+      "technologies": [
+        "Microsoft Azure",
+        "Microsoft 365",
+        "Power Apps",
+        "Power Automate",
+        "SharePoint Online",
+        "REST APIs",
+        "JSON",
+        "SQL databases"
+      ],
+      "capabilityTags": [
+        "Cloud Engineering",
+        "Enterprise Integration",
+        "Business Process Automation",
+        "Data Synchronization",
+        "Backend Extensions",
+        "Integration Reliability"
+      ],
+      "company": "Trucell",
+      "client": null,
+      "role": "Power Platform Consultant & Data Engineer at Trucell (employment context)",
+      "evidence": {
+        "type": "employment-experience",
+        "label": "Employment experience and company/product context; not an assertion of ownership of every capability.",
+        "reviewStatus": "draft-review-required",
+        "reviewRequirement": "Review employment scope, attribution and permission before release."
+      },
+      "reportedOutcome": "Enterprise integration and workflow engineering; no supplied numerical result",
+      "sourceLinks": [
+        "https://trucell.com.au/solutions/microsoft-solutions/"
+      ],
+      "hero": {
+        "path": "/assets/06-trucell/06-tms-hero.webp",
+        "alt": "Translucent cloud-shaped infrastructure hub linking application, automation, API and database symbols to connected business systems in a modern enterprise setting.",
+        "caption": "Original conceptual illustration of interconnected business applications, cloud infrastructure, automation and data services. Not an actual client site, Trucell office or production system."
+      },
+      "architecture": {
+        "path": "/assets/06-trucell/06-tms-architecture.webp",
+        "alt": "Business users, operations teams and management connect to Power Apps, Power Automate and SharePoint Online in the Microsoft 365 ecosystem. These capabilities connect conceptually to Azure and backend services, REST APIs and JSON, and data synchronization, with business systems, external services and SQL databases. Access controls, error handling, reliability and monitoring are cross-cutting considerations.",
+        "caption": "Conceptual integration architecture illustrating relationships between business users, Microsoft 365 and Power Platform, Azure and integration services, external systems and SQL databases, with cross-cutting reliability considerations."
+      },
+      "demo": null,
+      "featuredOrder": null
+    },
+    {
+      "id": "07",
+      "title": "Enterprise Power Platform Solution",
+      "subtitle": "Enterprise automation powered by a structured business data architecture",
+      "category": "Power Platform Architecture",
+      "secondaryCategories": [
+        "Enterprise Automation",
+        "Microsoft Dataverse",
+        "Enterprise Solution Architecture"
+      ],
+      "route": "/projects/enterprise-power-platform",
+      "contentFile": "content/case-studies/07-epp-case-study.txt",
+      "summary": "Architected a Power Automate and Microsoft Dataverse solution supporting 1,500+ users, bringing enterprise process automation and structured business data together.",
+      "accent": "#A78BFA",
+      "technologies": [
+        "Microsoft Power Automate",
+        "Microsoft Dataverse"
+      ],
+      "capabilityTags": [
+        "Workflow Orchestration",
+        "Business Process Automation",
+        "Enterprise Data Architecture",
+        "Solution Architecture"
+      ],
+      "company": null,
+      "client": null,
+      "role": null,
+      "evidence": {
+        "type": "user-reported-achievement",
+        "label": "Achievement reported by Sang N; not independently verified.",
+        "reviewStatus": "draft-review-required",
+        "reviewRequirement": "Review personal contribution, result, measurement definition if applicable, and permission before release."
+      },
+      "reportedOutcome": "1,500+ users supported",
+      "sourceLinks": [],
+      "hero": {
+        "path": "/assets/07-power-platform/07-epp-hero.webp",
+        "alt": "A large translucent violet data core at the center of a connected architectural campus, linked by glowing paths to glass workflow stations and people.",
+        "caption": "Original conceptual illustration of enterprise workflow orchestration, a structured data core and a large connected user population. Not a real client site or product screenshot."
+      },
+      "architecture": {
+        "path": "/assets/07-power-platform/07-epp-architecture.webp",
+        "alt": "A reported population of 1,500+ supported users connects to an illustrative business request entry point. Power Automate represents process orchestration and Microsoft Dataverse represents structured business data; the two are linked conceptually. Access control, error handling, monitoring and lifecycle management are design considerations.",
+        "caption": "Conceptual Power Automate and Dataverse architecture, highlighting the reported supported user population and relevant design considerations. Not a production topology."
+      },
+      "demo": {
+        "name": "ENTERPRISE SCALE EXPLORER",
+        "kind": "local simulation"
+      },
+      "featuredOrder": 1
+    },
+    {
+      "id": "08",
+      "title": "Intelligent Invoice Automation",
+      "subtitle": "Transforming manual document processing into connected, automated business workflows",
+      "category": "AI & Intelligent Automation",
+      "secondaryCategories": [
+        "Power Platform",
+        "Enterprise Integration",
+        "Business Process Automation"
+      ],
+      "route": "/projects/intelligent-invoice-automation",
+      "contentFile": "content/case-studies/08-iia-case-study.txt",
+      "summary": "Reduced invoice processing time by 80% using Power Automate, AI Builder and custom connectors, combining intelligent document processing with connected business workflows.",
+      "accent": "#2DD4BF",
+      "technologies": [
+        "Microsoft Power Automate",
+        "AI Builder",
+        "custom connectors"
+      ],
+      "capabilityTags": [
+        "Intelligent Document Processing",
+        "Workflow Automation",
+        "Custom Connectors",
+        "API Integration",
+        "Business Process Automation"
+      ],
+      "company": null,
+      "client": null,
+      "role": null,
+      "evidence": {
+        "type": "user-reported-achievement",
+        "label": "Achievement reported by Sang N; not independently verified.",
+        "reviewStatus": "draft-review-required",
+        "reviewRequirement": "Review personal contribution, result, measurement definition if applicable, and permission before release."
+      },
+      "reportedOutcome": "80% reduction in invoice processing time",
+      "sourceLinks": [],
+      "hero": {
+        "path": "/assets/08-invoice/08-iia-hero.webp",
+        "alt": "White paper documents enter a translucent teal scanning aperture; symbolic digital data cards travel along a luminous ribbon through an automation station toward validated records.",
+        "caption": "Original conceptual illustration of an automated document-processing assembly line transforming paper invoices into structured digital information. Not a client photograph, production system or product screenshot."
+      },
+      "architecture": {
+        "path": "/assets/08-invoice/08-iia-architecture.webp",
+        "alt": "A sample invoice flows to AI Builder for structured field extraction and then Power Automate for illustrative validation and routing. Valid data goes to custom connectors; data needing review flows to an example human-review step and returns for revalidation. The reported time reduction is 80%. The workflow is illustrative, not a production export.",
+        "caption": "Conceptual invoice-to-data workflow using AI Builder, Power Automate and custom connectors, with illustrative validation and exception handling. Reported outcome: 80% reduction in processing time."
+      },
+      "demo": {
+        "name": "INVOICE AUTOMATION SIMULATOR",
+        "kind": "local simulation"
+      },
+      "featuredOrder": 4
+    },
+    {
+      "id": "09",
+      "title": "Power BI Performance Engineering",
+      "subtitle": "Optimizing analytics responsiveness for a more efficient business intelligence experience",
+      "category": "Data & Analytics Engineering",
+      "secondaryCategories": [
+        "Microsoft Power BI",
+        "Performance Optimization",
+        "Analytics Engineering"
+      ],
+      "route": "/projects/power-bi-performance",
+      "contentFile": "content/case-studies/09-pbi-case-study.txt",
+      "summary": "Optimized a Power BI dashboard, reducing its reported loading time from 12 seconds to under 2 seconds and improving analytics responsiveness.",
+      "accent": "#FACC6B",
+      "technologies": [
+        "Microsoft Power BI"
+      ],
+      "capabilityTags": [
+        "Performance Optimization",
+        "Business Intelligence",
+        "Analytics Engineering",
+        "Technical Troubleshooting"
+      ],
+      "company": null,
+      "client": null,
+      "role": null,
+      "evidence": {
+        "type": "user-reported-achievement",
+        "label": "Achievement reported by Sang N; not independently verified.",
+        "reviewStatus": "draft-review-required",
+        "reviewRequirement": "Review personal contribution, result, measurement definition if applicable, and permission before release."
+      },
+      "reportedOutcome": "Dashboard loading time reduced from 12 seconds to under 2 seconds",
+      "sourceLinks": [],
+      "hero": {
+        "path": "/assets/09-power-bi/09-pbi-hero.webp",
+        "alt": "A precision gold and dark-metal optical processor focuses a dense stream of illuminated data particles into orderly translucent analytics bars in a graphite architectural studio.",
+        "caption": "Original conceptual illustration of an optical data processor transforming a dense data stream into organized analytics output. Not a photograph of client infrastructure, a real report screenshot or performance evidence."
+      },
+      "architecture": {
+        "path": "/assets/09-power-bi/09-pbi-architecture.webp",
+        "alt": "Four conceptual areas—data sources, semantic model, calculations and report visuals—are linked in order. A separate comparison shows reported dashboard loading time before at 12 seconds and after at under 2 seconds.",
+        "caption": "General investigation areas across the analytics execution path, with the reported improvement from 12 seconds to under 2 seconds. The illustrated categories are diagnostic considerations, not confirmed tuning steps."
+      },
+      "demo": {
+        "name": "PERFORMANCE LAB",
+        "kind": "local simulation"
+      },
+      "featuredOrder": null
+    },
+    {
+      "id": "10",
+      "title": "Enterprise API Integration",
+      "subtitle": "Connecting enterprise business platforms through Azure Functions and custom APIs",
+      "category": "Azure Cloud & Enterprise Integration",
+      "secondaryCategories": [
+        "Backend Engineering",
+        "API Development",
+        "Enterprise Solution Architecture"
+      ],
+      "route": "/projects/enterprise-api-integration",
+      "contentFile": "content/case-studies/10-api-case-study.txt",
+      "summary": "Engineered Azure Functions and API integrations connecting Oracle ERP, Stripe and enterprise business systems, demonstrating custom cloud-based integration engineering beyond standard connectors.",
+      "accent": "#67E8F9",
+      "technologies": [
+        "Microsoft Azure Functions",
+        "API integrations"
+      ],
+      "capabilityTags": [
+        "Cloud Integration",
+        "Azure Functions",
+        "Backend Engineering",
+        "API Integration",
+        "Enterprise Systems"
+      ],
+      "company": null,
+      "client": null,
+      "role": null,
+      "evidence": {
+        "type": "user-reported-achievement",
+        "label": "Achievement reported by Sang N; not independently verified.",
+        "reviewStatus": "draft-review-required",
+        "reviewRequirement": "Review personal contribution, result, measurement definition if applicable, and permission before release."
+      },
+      "reportedOutcome": "Engineered integrations connecting Oracle ERP, Stripe and enterprise business systems.",
+      "sourceLinks": [],
+      "hero": {
+        "path": "/assets/10-api/10-api-hero.webp",
+        "alt": "A translucent cloud-shaped glass hub with symbolic code brackets and a lightning bolt, connected by glowing cyan lines to three distinct buildings representing enterprise information, a connected payment platform and business applications.",
+        "caption": "Original conceptual illustration of a cloud integration hub connecting distinct enterprise platforms through illuminated paths. Not a photograph of customer infrastructure or proof of a production architecture."
+      },
+      "architecture": {
+        "path": "/assets/10-api/10-api-architecture.webp",
+        "alt": "Azure Functions sits between three separate conceptual platform nodes labeled Oracle ERP, Stripe and enterprise business systems. Non-directional connectors link each node to the cloud integration services box. The diagram includes authentication, transformation, error handling and observability as general design considerations.",
+        "caption": "Conceptual connectivity across Oracle ERP, Stripe and enterprise business systems through Azure Functions. Lines represent illustrative relationships; actual routes and topology were not supplied."
+      },
+      "demo": {
+        "name": "API MISSION CONTROL",
+        "kind": "local simulation"
+      },
+      "featuredOrder": 5
+    },
+    {
+      "id": "11",
+      "title": "Enterprise ALM & DevOps",
+      "subtitle": "Coordinated multi-region enterprise releases with operational continuity",
+      "category": "Enterprise ALM & DevOps",
+      "secondaryCategories": [
+        "Cloud Architecture",
+        "Release Engineering",
+        "Enterprise Governance"
+      ],
+      "route": "/projects/enterprise-alm-devops",
+      "contentFile": "content/case-studies/11-alm-case-study.txt",
+      "summary": "Designed an Azure DevOps application lifecycle management approach enabling monthly multi-region releases with zero downtime, demonstrating an architecture perspective that extends beyond development to ongoing enterprise software delivery.",
+      "accent": "#4ADE80",
+      "technologies": [
+        "Azure DevOps"
+      ],
+      "capabilityTags": [
+        "Application Lifecycle Management",
+        "Azure DevOps",
+        "Release Coordination",
+        "CI/CD",
+        "Enterprise Governance"
+      ],
+      "company": null,
+      "client": null,
+      "role": null,
+      "evidence": {
+        "type": "user-reported-achievement",
+        "label": "Achievement reported by Sang N; not independently verified.",
+        "reviewStatus": "draft-review-required",
+        "reviewRequirement": "Review personal contribution, result, measurement definition if applicable, and permission before release."
+      },
+      "reportedOutcome": "Monthly multi-region releases with zero downtime.",
+      "sourceLinks": [],
+      "hero": {
+        "path": "/assets/11-alm/11-alm-hero.webp",
+        "alt": "A glowing blue globe surrounded by a curved emerald and azure delivery pathway connecting five translucent glass symbols representing development, validation, application packaging, deployment and lifecycle continuity.",
+        "caption": "Original conceptual illustration of a continuous application delivery lifecycle and interconnected regional release destinations. Not an actual deployment pipeline, customer infrastructure or map of production regions."
+      },
+      "architecture": {
+        "path": "/assets/11-alm/11-alm-architecture.webp",
+        "alt": "Development connects to Validation, then Release coordination using Azure DevOps. The diagram branches to Region A, Region B and Other regions, all explicitly illustrative, and states the reported outcome of monthly multi-region releases with zero downtime.",
+        "caption": "Conceptual Azure DevOps lifecycle from development through validation and release coordination to illustrative regional targets. The reported monthly multi-region release outcome is shown below; actual pipeline steps and locations were not supplied."
+      },
+      "demo": {
+        "name": "RELEASE CONTROL ROOM",
+        "kind": "local simulation"
+      },
+      "featuredOrder": 6
+    },
+    {
+      "id": "12",
+      "title": "ASP.NET Core & REST API Engineering",
+      "subtitle": "Scalable backend services and enterprise application performance",
+      "category": "C#/.NET & Backend Engineering",
+      "secondaryCategories": [
+        "Enterprise Architecture",
+        "API Development",
+        "Performance Engineering"
+      ],
+      "route": "/projects/aspnet-core-rest-api-engineering",
+      "contentFile": "content/case-studies/12-dotnet-case-study.txt",
+      "summary": "Developed scalable ASP.NET Core applications and REST APIs, improving performance by 35% across enterprise systems. This work demonstrates the ability to engineer custom backend applications beyond standard low-code development.",
+      "accent": "#818CF8",
+      "technologies": [
+        "ASP.NET Core",
+        "REST APIs"
+      ],
+      "capabilityTags": [
+        "C#",
+        ".NET",
+        "ASP.NET Core",
+        "REST APIs",
+        "Backend Engineering"
+      ],
+      "company": null,
+      "client": null,
+      "role": null,
+      "evidence": {
+        "type": "user-reported-achievement",
+        "label": "Achievement reported by Sang N; not independently verified.",
+        "reviewStatus": "draft-review-required",
+        "reviewRequirement": "Review personal contribution, result, measurement definition if applicable, and permission before release."
+      },
+      "reportedOutcome": "35% performance improvement across enterprise systems.",
+      "sourceLinks": [],
+      "hero": {
+        "path": "/assets/12-dotnet/12-dotnet-hero.webp",
+        "alt": "A glass and metal multilayer processing chassis with a code-bracket symbol, illuminated indigo and blue pathways linking abstract laptop, tablet and mobile clients to the core and data-like structures.",
+        "caption": "Original conceptual illustration of a modular backend application processing core and connected clients and data services. Not a photograph of a customer environment or actual application architecture."
+      },
+      "architecture": {
+        "path": "/assets/12-dotnet/12-dotnet-architecture.webp",
+        "alt": "Application client exchanges requests and responses with the ASP.NET Core backend, which connects to illustrative data or services. The diagram states the reported 35% performance improvement across enterprise systems and identifies itself as conceptual rather than a production topology or benchmark breakdown.",
+        "caption": "Conceptual backend architecture linking an application client to ASP.NET Core REST API and application logic, and then to illustrative data or service dependencies. The reported performance improvement appears independently of the illustrative components."
+      },
+      "demo": {
+        "name": "BACKEND API LAB",
+        "kind": "local simulation"
+      },
+      "featuredOrder": 2
+    },
+    {
+      "id": "13",
+      "title": "Enterprise AI & Agent Engineering",
+      "subtitle": "Intelligent agents and AI-powered business applications",
+      "category": "AI & Intelligent Automation",
+      "secondaryCategories": [
+        "Solution Architecture",
+        "Agent Development",
+        "Enterprise Integration"
+      ],
+      "route": "/projects/enterprise-ai-agent-engineering",
+      "contentFile": "content/case-studies/13-ai-case-study.txt",
+      "summary": "Engineered AI-powered applications and agents using Azure OpenAI and Copilot Studio, reducing manual workflows by 45%. This work demonstrates the practical application of AI engineering capabilities to enterprise business processes.",
+      "accent": "#2DD4BF",
+      "technologies": [
+        "Azure OpenAI",
+        "Copilot Studio"
+      ],
+      "capabilityTags": [
+        "AI Engineering",
+        "Azure OpenAI",
+        "Copilot Studio",
+        "Agent Development",
+        "Intelligent Automation"
+      ],
+      "company": null,
+      "client": null,
+      "role": null,
+      "evidence": {
+        "type": "user-reported-achievement",
+        "label": "Achievement reported by Sang N; not independently verified.",
+        "reviewStatus": "draft-review-required",
+        "reviewRequirement": "Review personal contribution, result, measurement definition if applicable, and permission before release."
+      },
+      "reportedOutcome": "45% reduction in manual workflows.",
+      "sourceLinks": [],
+      "hero": {
+        "path": "/assets/13-ai/13-ai-hero.webp",
+        "alt": "A translucent glowing teal sphere of connected nodes on a circular dark metallic plinth, surrounded by three glass panels symbolizing conversation, information and workflow assistance, with restrained teal and violet connections.",
+        "caption": "Original conceptual illustration of enterprise AI capabilities connecting conversational interactions, information and workflow support. Not a live application, customer system, actual model architecture or production topology."
+      },
+      "architecture": {
+        "path": "/assets/13-ai/13-ai-architecture.webp",
+        "alt": "Illustrative business requests feed into a conceptual AI applications and agents group containing separate Azure OpenAI and Copilot Studio cards. The group connects to illustrative workflow assistance. The diagram shows the reported 45% reduction in manual workflows and notes that it is not production topology or a measurement breakdown.",
+        "caption": "Conceptual capability architecture showing business requests, the reported technologies Azure OpenAI and Copilot Studio grouped as AI-powered applications and agents, and illustrative workflow assistance. Actual deployment topology and measurement breakdown were not supplied."
+      },
+      "demo": {
+        "name": "AI AGENT STUDIO",
+        "kind": "local simulation"
+      },
+      "featuredOrder": 3
+    }
+  ]
+}

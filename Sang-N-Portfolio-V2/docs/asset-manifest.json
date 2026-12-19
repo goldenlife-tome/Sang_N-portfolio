@@ -1,0 +1,222 @@
+{
+  "count": 27,
+  "bytes": 5659912,
+  "assets": [
+    {
+      "file": "public/assets/01-maintenance/01-mms-architecture.webp",
+      "url": "/assets/01-maintenance/01-mms-architecture.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 166820,
+      "sha256": "50168aeebb577d36ac2f323c45591af988c344e833a097ed7f9795ab96db79ee"
+    },
+    {
+      "file": "public/assets/01-maintenance/01-mms-hero.webp",
+      "url": "/assets/01-maintenance/01-mms-hero.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 218468,
+      "sha256": "892f9e590a7cf7f9b4c0087929f5296e99721d4dbf72281f747ce982c1fec0cf"
+    },
+    {
+      "file": "public/assets/02-safety/02-srs-architecture.webp",
+      "url": "/assets/02-safety/02-srs-architecture.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 181984,
+      "sha256": "7600557cc627fb3f8ee46c0e8e3f0a26503cb0498cd49af554677c17cf39a55f"
+    },
+    {
+      "file": "public/assets/02-safety/02-srs-hero.webp",
+      "url": "/assets/02-safety/02-srs-hero.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 218366,
+      "sha256": "876e77f4991ab7750cd578ee9042b325128583b38b53aedabe9c2991256d6ccc"
+    },
+    {
+      "file": "public/assets/03-marine/03-mpms-architecture.webp",
+      "url": "/assets/03-marine/03-mpms-architecture.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 193882,
+      "sha256": "dccdff3dc686c485b034e0ceebf1f5a5faf2296ecb568dda350983fc8ce0e41a"
+    },
+    {
+      "file": "public/assets/03-marine/03-mpms-hero.webp",
+      "url": "/assets/03-marine/03-mpms-hero.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 212096,
+      "sha256": "0966eba1d65b9bf8b3396d483c7ef80bcbbec4cc0f4776846e6587ba318e033a"
+    },
+    {
+      "file": "public/assets/04-tasken/04-tpt-architecture.webp",
+      "url": "/assets/04-tasken/04-tpt-architecture.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 188780,
+      "sha256": "267b480c900b0bc19fbd1bc1d245d7bb074cfeaa5b2034a1e7aa9d4dc713fc6e"
+    },
+    {
+      "file": "public/assets/04-tasken/04-tpt-hero.webp",
+      "url": "/assets/04-tasken/04-tpt-hero.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 145906,
+      "sha256": "045a30a0280eaac742c35709108ded417197f78c80dfd7ca6d05de32781c7628"
+    },
+    {
+      "file": "public/assets/05-workplace/05-mw-architecture.webp",
+      "url": "/assets/05-workplace/05-mw-architecture.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 211712,
+      "sha256": "85eaa3749b9b95e062db0cfb9707f26c90d6b5042af282d7c920e849bc072eb2"
+    },
+    {
+      "file": "public/assets/05-workplace/05-mw-hero.webp",
+      "url": "/assets/05-workplace/05-mw-hero.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 258634,
+      "sha256": "4669e1c864d8443ea70157fc38edf2e024236184dab8bea9264117b6501f6a7a"
+    },
+    {
+      "file": "public/assets/06-trucell/06-tms-architecture.webp",
+      "url": "/assets/06-trucell/06-tms-architecture.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 204756,
+      "sha256": "41c75652d0067337a1ed66b8c7db934b7aab10f444cbf1cd94dab4a9322d7a3f"
+    },
+    {
+      "file": "public/assets/06-trucell/06-tms-hero.webp",
+      "url": "/assets/06-trucell/06-tms-hero.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 294510,
+      "sha256": "047f8b0675598377b8be127e37e7383015af7029711811a27a3be0efb2fd1a0c"
+    },
+    {
+      "file": "public/assets/07-power-platform/07-epp-architecture.webp",
+      "url": "/assets/07-power-platform/07-epp-architecture.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 184756,
+      "sha256": "ec224128b3e05baf7fc42c0b331e24e7ef742d5b1cfea736e429251e2d84d7ca"
+    },
+    {
+      "file": "public/assets/07-power-platform/07-epp-hero.webp",
+      "url": "/assets/07-power-platform/07-epp-hero.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 413192,
+      "sha256": "0a25b7812279d7201c58492df5cc7a551eedf2929f12515d74c90da6b765b9ba"
+    },
+    {
+      "file": "public/assets/08-invoice/08-iia-architecture.webp",
+      "url": "/assets/08-invoice/08-iia-architecture.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 180676,
+      "sha256": "165eebece791cd253f1d4943c307224096ac6b83da397390b50690cd30fd95d0"
+    },
+    {
+      "file": "public/assets/08-invoice/08-iia-hero.webp",
+      "url": "/assets/08-invoice/08-iia-hero.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 249366,
+      "sha256": "3e46c02510fcf67703de48229683209d9eab6393194733fc2a11d382a6685fbb"
+    },
+    {
+      "file": "public/assets/09-power-bi/09-pbi-architecture.webp",
+      "url": "/assets/09-power-bi/09-pbi-architecture.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 183042,
+      "sha256": "cac1cf7ced27292c57fb786612dab09250e7068bb69e73a03aa533fbf8c338b4"
+    },
+    {
+      "file": "public/assets/09-power-bi/09-pbi-hero.webp",
+      "url": "/assets/09-power-bi/09-pbi-hero.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 246618,
+      "sha256": "c5b0393a7a527050b714cf85ee05d932b9455024c6611d080e7ff1a50e240ec8"
+    },
+    {
+      "file": "public/assets/10-api/10-api-architecture.webp",
+      "url": "/assets/10-api/10-api-architecture.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 182514,
+      "sha256": "f32c525e87e4684db78e2a8f24a0456b5b96b6cb65dddb0247565e2c178935b7"
+    },
+    {
+      "file": "public/assets/10-api/10-api-hero.webp",
+      "url": "/assets/10-api/10-api-hero.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 285160,
+      "sha256": "d3234a5598390ee0dd01ec6c680b5157aa3c01a13c78cf8a6e65f85676291543"
+    },
+    {
+      "file": "public/assets/11-alm/11-alm-architecture.webp",
+      "url": "/assets/11-alm/11-alm-architecture.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 180850,
+      "sha256": "e6031f8a4b8574cbbe70b9854e535d11622cdee008cd1ddb3646429bba0f1375"
+    },
+    {
+      "file": "public/assets/11-alm/11-alm-hero.webp",
+      "url": "/assets/11-alm/11-alm-hero.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 221206,
+      "sha256": "b8ec2b449c4bff07e5d8df6bd8199491e0c76dbaed517a6ea2bc2150019cb145"
+    },
+    {
+      "file": "public/assets/12-dotnet/12-dotnet-architecture.webp",
+      "url": "/assets/12-dotnet/12-dotnet-architecture.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 180282,
+      "sha256": "363dcfb5f0990c80e5464d6126bfe3117bcd3d936f352e17201b467cf5ec98de"
+    },
+    {
+      "file": "public/assets/12-dotnet/12-dotnet-hero.webp",
+      "url": "/assets/12-dotnet/12-dotnet-hero.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 174272,
+      "sha256": "756da566798179463f5021ee3671b20a31d37c3735945756de335290004f5dfc"
+    },
+    {
+      "file": "public/assets/13-ai/13-ai-architecture.webp",
+      "url": "/assets/13-ai/13-ai-architecture.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 181326,
+      "sha256": "1706dff79efdcbec4dfacc38ab17f0e05f0e66bdf318fd8b842e923ee49c5591"
+    },
+    {
+      "file": "public/assets/13-ai/13-ai-hero.webp",
+      "url": "/assets/13-ai/13-ai-hero.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 142474,
+      "sha256": "f6312266c560428e5430eb1b64a27fca503c8c856f82af6f4b55177b61488c51"
+    },
+    {
+      "file": "public/assets/personal/homepage-concept-illustration.webp",
+      "url": "/assets/personal/homepage-concept-illustration.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 158264,
+      "sha256": "5b50b452d14cf3e1a304111da241c07e6a213f61e070d7ba54ea4ba93e9f080d"
+    }
+  ]
+}

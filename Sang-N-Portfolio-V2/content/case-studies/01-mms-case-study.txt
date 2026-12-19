@@ -1,0 +1,59 @@
+Maintenance Management System
+Connected industrial maintenance through offline-capable enterprise software
+
+Evidence: Company/product context; individual project contribution not established.
+Category: Enterprise Applications & Cloud Engineering
+Company: MLTech Soft
+Client (company-reported): Unilever
+Technologies: Microsoft Azure; Power BI; Progressive Web Application (PWA); Offline Data Synchronization; Cloud Integration
+
+PROJECT CARD SUMMARY
+An offline-capable enterprise maintenance platform connecting work orders, inventory, maintenance planning and operational analytics across industrial manufacturing facilities.
+
+OVERVIEW
+MLTech Soft's Maintenance Management System was developed for Unilever's manufacturing operations in Southeast Asia. The project unified essential industrial maintenance activities within a Progressive Web Application, enabling technicians and operational teams to access and record information from mobile phones, tablets and desktop computers. Azure provides cloud infrastructure, while Power BI supports operational reporting.
+
+BUSINESS CHALLENGE
+Industrial facilities require timely preventive maintenance and repairs, but technicians may work in locations where internet connectivity is unreliable. Paper-based workflows and disconnected work orders, inventory and maintenance information can impede operational visibility. Manual reporting adds effort and makes equipment performance and maintenance activities harder to monitor.
+
+SOLUTION
+The platform connects maintenance personnel, work orders, maintenance planning, spare-part information and reporting in one digital environment. Its offline-capable design lets technicians capture maintenance records and supporting photographs during connectivity interruptions and synchronize information with central data when connectivity returns. Azure supports the centralized application environment. Power BI transforms captured operational information into reporting insights.
+
+KEY FUNCTIONAL CAPABILITIES
+- Work-order management: Centralized creation, management and monitoring of maintenance tasks.
+- Offline operations: Capture maintenance records and photos when connectivity is unavailable; synchronize when connected.
+- Inventory visibility: Access spare-part and inventory information to support maintenance and resource planning.
+- Preventive maintenance: Support structured maintenance scheduling and planning.
+- Cross-device access: Usable on mobile phones, tablets and desktops.
+- Operational reporting: Power BI reporting on maintenance performance, equipment downtime, task completion and spare-part consumption.
+
+CONCEPTUAL TECHNICAL ARCHITECTURE
+1. Maintenance personnel use the Progressive Web App on their available device.
+2. Offline data capture supports local records and photos during interrupted connectivity.
+3. Information is synchronized with the central application and data when connectivity becomes available.
+4. Azure hosts or supports the central cloud application environment containing work-order, inventory and maintenance-planning capabilities.
+5. Power BI provides operational reporting from centralized maintenance information.
+
+Architecture caption: Conceptual view of capabilities documented in the supplied MLTech Soft case study; not a verified production topology. Specific Azure services, data storage engine, frontend/backend framework, synchronization algorithms, authentication implementation and integration endpoints were not provided.
+
+ENGINEERING PERSPECTIVE
+An industrial maintenance application must accommodate the operational constraints of factory environments, rather than assume constant connectivity. The Offline-First approach illustrates the importance of preserving work during interruptions and reconciling data when connections return. Centralized operational data enables consistent work-order and inventory visibility and creates a foundation for reporting.
+
+Potential architecture considerations for this type of solution include local data persistence, synchronization reliability, conflict resolution, recoverability, access controls and data integrity. These are conceptual engineering concerns, not claims that any particular algorithm or implementation was used in this project.
+
+REPORTED PROJECT OUTCOMES
+100+ maintenance personnel: The supplied MLTech Soft case study reports the system supporting more than 100 maintenance personnel in their daily activities.
+5+ years of operation: The supplied company case study reports more than five years of reliable performance, with ongoing maintenance and improvement. This is a company-reported project history, not Sang N's employment tenure.
+Offline operational continuity: Maintenance activities can be recorded even under limited internet connectivity.
+Centralized visibility: Maintenance information and reporting support visibility into tasks, equipment and spare parts.
+Digital transformation: The solution connects formerly fragmented maintenance processes within a centralized digital platform.
+
+VISUAL ASSET CAPTIONS
+Hero: Conceptual illustration of connected industrial maintenance workflows; not a photograph of Unilever facilities or personnel.
+Hero alt text: Industrial technician using a rugged tablet beside manufacturing equipment, with conceptual work-order, inventory, synchronization and analytics elements.
+Architecture: Conceptual view of capabilities documented in the supplied MLTech Soft case study; not a verified production topology. Specific Azure services, data storage engine, frontend/backend framework, synchronization algorithms, authentication implementation and integration endpoints were not provided.
+Architecture alt text: Maintenance personnel access a Progressive Web App with offline local capture; connected synchronization links to an Azure-supported central application for work orders, inventory and maintenance planning; Power BI provides reporting.
+
+SUPPLIED PUBLIC REFERENCES
+https://mltechsoft.com/portfolio/maintenance-management-system/
+Source context: supplied project/company material; links and claims have not been independently reverified in this consolidation.

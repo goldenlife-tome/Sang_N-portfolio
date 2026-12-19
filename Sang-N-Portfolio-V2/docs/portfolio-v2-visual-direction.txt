@@ -1,0 +1,99 @@
+SANG N — PORTFOLIO V2
+VISUAL IDENTITY AND DESIGN DIRECTION
+Version: 18 December 2026
+
+01. CREATIVE CONCEPT
+Architecting Intelligent Enterprise Systems
+A premium, technically sophisticated personal portfolio for Sang N, a Power Platform & C#/.NET Architect specializing in Azure, AI and API Integration.
+
+The visual identity should communicate an architect who connects low-code and full-code engineering into secure, scalable, maintainable enterprise solutions. Avoid presenting the site as a Microsoft product, a conventional SaaS dashboard or a generic freelance landing page. The identity is personal and independent; Microsoft-inspired technology colors communicate expertise, not employer affiliation or endorsement.
+
+02. DESIGN PRINCIPLES
+- Editorial clarity first: bold, relatively short headings, generous whitespace, intentional content hierarchy and restrained prose.
+- Enterprise credibility: projects, technical decisions, verified outcomes and architecture evidence are more important than ornamental effects.
+- Dimensional but disciplined: use cinematic depth and 3D scenes as deliberate focal points, not on every section.
+- Cohesion: shared radii, border treatment, surface levels, icon style and type scale across all pages and projects.
+- Make primary actions obvious. Avoid redundant badges, filler labels, stock marketing copy, repetitive headings, and decorative numbering.
+- Preserve existing case study evidence. Do not visually imitate proprietary applications or imply affiliation.
+
+03. COLOR SYSTEM — DARK-FIRST
+Base background:             #081321  (deep navy)
+Elevated surface:            #111F30  (midnight slate)
+Secondary surface:           #17283B  (blue slate)
+Structural divider/border:   #30435C  (muted steel)
+Primary text:                #F3F7FC  (cool white)
+Secondary text:              #A9B9CC  (mist blue)
+General interactive accent:  #38BDF8  (sky blue)
+
+Capability colors (accent use only; not entire page backgrounds):
+Power Platform / low-code:   #A78BFA  (violet)
+C#/.NET / full-code:          #818CF8  (indigo)
+Azure / cloud:               #38BDF8  (sky blue)
+AI / intelligent automation: #2DD4BF  (teal)
+APIs / integration:          #67E8F9  (cyan)
+Data / analytics:            #FACC6B  (warm gold)
+ALM / DevOps:                #4ADE80  (emerald)
+M365 / digital workplace:    #A9B9CC  (mist slate)
+
+Apply color to thin highlights, icon backgrounds, links, selected states, progress evidence and diagram nodes. Use only one or two relevant accent families per composition. Distinguish categories with labels and icons as well as color. Reserve high-saturation gradients for key visual moments. Use dark text on bright-filled primary controls where needed for contrast. Validate actual text and control contrast before release. Optional light theme, if implemented, must have separately designed and tested color tokens; it must not compromise the dark-first concept.
+
+04. TYPOGRAPHY
+Suggested heading family: Space Grotesk (or a visually similar geometric, professional sans serif).
+Suggested body family: Inter (or a neutral system sans serif).
+Technical labels and code: IBM Plex Mono (or a system monospace).
+Make typography work with locally installed or system fallback fonts; do not depend on paid resources or blocked remote fonts.
+Hero headline: approximately 56–76px on generous desktop layouts, responsive down to around 34–44px on phones. Do not force the full professional title onto a single line.
+Page headings: approximately 36–48px desktop; 28–36px mobile.
+Section headings: approximately 26–34px.
+Body: 16–18px; comfortable line-height around 1.55–1.7.
+Technical captions and labels: around 13–14px when appropriate; avoid tiny text.
+Use weight, spacing and structure, not excessive all caps. Tabular numerals are helpful for performance metrics.
+
+05. LAYOUT AND UI
+Use a centered, readable content area with roughly 1120–1280px maximum width on large screens, adaptable section gutters (24px desktop minimum; 16px phone), a consistent space scale and fluid layouts. Let dramatic scenes extend wider when helpful.
+Desktop: editorial split compositions, project grids, comparison sections and generous purposeful spacing.
+Mobile: one clear reading order, natural text wraps, readily tappable links and controls, no horizontal overflow.
+Cards: use sparingly, with modest corners (roughly 10–16px), restrained 1px borders, clear content hierarchy and subtle elevation.
+Buttons: primary high-contrast solid accent, secondary understated outline or text; visible focus states.
+Navigation: simple, stable, clear active page, original personal wordmark or restrained typographic name. No imitation of Microsoft or third-party brand interfaces.
+Icons: consistent thin-stroke line icons; only use icons where they communicate an action or category. Keep recognizable text labels.
+Project tiles: consistent image ratio (16:9), strong title, one concise result or value statement, few relevant technology tags. No unsupported metrics or invented project claims.
+
+06. IMAGERY AND VISUAL LANGUAGE
+Hero illustrations: original cinematic architectural scenes, physically plausible translucent glass, disciplined metallic surfaces, restrained illuminated connections, navy environments, capability-specific accents. Composition must be intentional and distinct for each project, not a recolored clone.
+Prefer images with no embedded headline or metric text for newly created project covers, letting accessible website text present those facts. Existing text-bearing illustrations may remain where useful as supporting images.
+Technical diagrams: consistent widescreen format; precise readable labels, high contrast, tidy connectors, meaningful relationships, visible boundaries, ample internal padding. Diagrams must identify conceptual or illustrative representations when actual deployment details are not verified.
+Screenshots and existing product imagery: preserve source provenance and use only where appropriate and approved for public display; do not restage a third-party interface as original work.
+Portrait: retain Sang N's authentic supplied portrait. Do not invent a new identity or substitute a stock person.
+Homepage scene: retain the Earth-centered-on-Hanoi concept as a potential visual anchor and extend it to the broader low-code/full-code/cloud/AI identity. The specific homepage composition is defined in Step 4.
+All 13 case study hero illustrations and architectures should share this design grammar, while preserving factual distinctions between the projects.
+
+07. INTERACTION AND MOTION
+Use purposeful interactive visuals: a connected expertise map, optionally rotating globe, responsive project filtering, meaningful diagram highlighting and smooth transitions. Do not require hover for essential content.
+Keep animations subtle and paced; use motion to clarify relationships, not distract. Avoid continuous animation across all cards or heavy effects that compromise responsiveness.
+Support prefers-reduced-motion, keyboard navigation, visible focus indicators, keyboard-operable controls and equivalent information in static content. Provide static fallbacks to WebGL/Canvas/3D scenes on slower or incompatible devices. If interactive charts or diagrams are used, provide text equivalents or an accessible detail view.
+
+08. PERFORMANCE AND ASSET HANDLING
+Keep the website responsive and lightweight in ordinary browsing conditions. Use optimized WebP or AVIF for large artwork, appropriate image sizes and responsive sources. Avoid delivering oversized originals where a smaller asset suffices.
+Prioritize the above-the-fold image and defer noncritical imagery, animation and heavyweight 3D logic. Reserve media space to prevent layout shifts.
+Use simple, maintainable solutions and freely available resources; no paid service dependencies without approval. No framework or implementation architecture is mandated by this brief.
+Never substitute flashy effects for an accessible, fast, navigable portfolio. Test on a typical desktop and a narrow mobile screen, and verify readability, keyboard interaction and reduced-motion behavior.
+
+09. CONTENT + VISUAL HIERARCHY
+Primary professional identity: Power Platform & C#/.NET Architect
+Supporting line: Azure, AI & API Integration
+Tagline: Bridging low-code innovation with full-code engineering.
+Position low-code and full-code equally. Present cloud, AI, API integration, data and DevOps as interconnected capabilities. Treat Microsoft 365 and digital workplace as established supporting expertise.
+Keep factual copy grounded in content/professional-profile.txt and the relevant case study sources. Do not use unverified metrics, dates, job titles, client contributions, employer logos or contact details. The freelance hourly rate is not public website copy by default.
+
+10. REVIEW CRITERIA
+- Does the identity read as an independent, multidisciplinary enterprise architect?
+- Are Power Platform and .NET balanced rather than one appearing secondary?
+- Are accent colors restrained, meaningful and consistent?
+- Do the visual assets complement the content rather than duplicate it?
+- Are diagram labels readable on desktop and mobile, with a text alternative?
+- Does the interaction still work without 3D or motion?
+- Are all project evidence and claims correctly attributed and qualified?
+- Are the layout, navigation and technical visuals original and coherent?
+
+This is a creative direction and design system proposal. It does not prescribe a particular frontend framework, fixed page composition, library or rendering implementation. Apply it alongside the professional profile and project evidence as the portfolio is developed one step at a time.

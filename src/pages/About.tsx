@@ -18,7 +18,7 @@ export default function About() {
       </section>
 
       <section className="section">
-        <div className="container" style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1.4fr) minmax(0, 1fr)', gap: 48 }} 
+        <div className="container split" style={{ gap: 48 }} 
              >
           <div>
             {profile.summary.map((para, i) => (

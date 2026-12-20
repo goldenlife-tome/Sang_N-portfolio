@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom'
 import { homepageCopy } from '../data/content'
 import { setpageTitle } from '../components/Layout'
 import { useState } from 'react'
@@ -41,7 +40,7 @@ export default function Contact() {
       </section>
 
       <section className="section">
-        <div className="container" style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1fr)', gap: 44, alignItems: 'start' }}>
+        <div className="container split" style={{ gap: 44, alignItems: 'start' }}>
           <div>
             <h2>What a first conversation covers</h2>
             <ul className="prose-list muted">

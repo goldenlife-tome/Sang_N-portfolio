@@ -2,7 +2,6 @@ import { Link, useParams } from 'react-router-dom'
 import { caseStudyFor, findProjectByRoute, getNeighbors } from '../data/content'
 import { setpageTitle } from '../components/Layout'
 import ArchFigure from '../components/ArchFigure'
-import { useEffect } from 'react'
 import type { CaseSection } from '../data/types'
 
 function Section({ section }: { section: CaseSection }) {
@@ -37,12 +36,6 @@ export default function ProjectDetail() {
 
   setpageTitle(project ? project.title : 'Case study not found', project?.subtitle)
 
-  useEffect(() => {
-    if (!project) return
-    const archSection = document.getElementById('architecture-figure')
-    // Architecture figure rendered below; no-op anchor handling
-  }, [project])
-
   if (!project || !caseStudy) {
     return (
       <section className="section">
@@ -60,7 +53,6 @@ export default function ProjectDetail() {
     project.evidence.type === 'user-reported-achievement' ? 'evidence-note' : 'evidence-note evidence-note--info'
 
   const isArch = (heading: string) => heading === 'Conceptual technical architecture'
-  const isOutcome = (heading: string) => heading.startsWith('Reported')
 
   return (
     <>

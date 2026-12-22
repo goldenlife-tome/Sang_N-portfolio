@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { featuredProjects, homepageCopy, expertise } from '../data/content'
 import { setpageTitle } from '../components/Layout'
 import ProjectCard from '../components/ProjectCard'
+import HeroCanvas from '../components/HeroCanvas'
 
 export default function Home() {
   setpageTitle('Power Platform & C#/.NET Architect', homepageCopy.introduction)
@@ -25,12 +26,9 @@ export default function Home() {
             </div>
           </div>
           <div className="hero__art">
-            <img
+            <HeroCanvas
               src="/assets/personal/homepage-concept-illustration.webp"
-              alt="Conceptual illustration of a connected globe and linked enterprise technology scenes representing cloud platforms, automation, data and AI working as one architecture."
-              width={1200}
-              height={900}
-              fetchPriority="high"
+              label="Conceptual illustration of a connected globe and linked enterprise technology scenes representing cloud platforms, automation, data and AI working as one architecture."
             />
           </div>
         </div>

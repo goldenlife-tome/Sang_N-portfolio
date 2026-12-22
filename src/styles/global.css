@@ -320,9 +320,30 @@ code, .mono {
   background: var(--surface);
   overflow: hidden;
   box-shadow: 0 24px 60px rgba(2, 8, 20, 0.55);
+  aspect-ratio: 4 / 3;
+  min-height: 280px;
 }
 
-.hero__art img { width: 100%; height: auto; }
+.hero__canvas-wrap,
+.hero__canvas-wrap canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.hero__canvas-wrap canvas { min-height: 280px; }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
 
 .hero__actions {
   display: flex;

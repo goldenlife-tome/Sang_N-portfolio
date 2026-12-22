@@ -11,216 +11,152 @@ interface CanvasSize {
   ratio: number
 }
 
-interface LandPoint {
-  longitude: number
-  latitude: number
-}
-
-const LAND_MASSES: LandPoint[][] = [
-  [
-    { longitude: -2.7, latitude: 0.48 },
-    { longitude: -2.35, latitude: 0.68 },
-    { longitude: -1.92, latitude: 0.55 },
-    { longitude: -1.7, latitude: 0.22 },
-    { longitude: -1.98, latitude: -0.02 },
-    { longitude: -2.42, latitude: 0.04 },
-    { longitude: -2.75, latitude: 0.26 },
-  ],
-  [
-    { longitude: -1.25, latitude: 0.42 },
-    { longitude: -0.78, latitude: 0.28 },
-    { longitude: -0.64, latitude: -0.08 },
-    { longitude: -0.86, latitude: -0.42 },
-    { longitude: -1.12, latitude: -0.58 },
-    { longitude: -1.42, latitude: -0.2 },
-  ],
-  [
-    { longitude: 0.1, latitude: 0.62 },
-    { longitude: 0.58, latitude: 0.72 },
-    { longitude: 1.08, latitude: 0.5 },
-    { longitude: 1.42, latitude: 0.25 },
-    { longitude: 1.14, latitude: 0.02 },
-    { longitude: 0.6, latitude: 0.1 },
-    { longitude: 0.32, latitude: 0.36 },
-  ],
-  [
-    { longitude: 1.5, latitude: -0.04 },
-    { longitude: 1.88, latitude: -0.2 },
-    { longitude: 1.72, latitude: -0.58 },
-    { longitude: 1.34, latitude: -0.72 },
-    { longitude: 1.12, latitude: -0.42 },
-  ],
-]
-
 const ORBITS = [
-  { width: 1.45, height: 0.38, tilt: -0.18, speed: 0.00022, phase: 0, color: '#38bdf8' },
-  { width: 1.3, height: 0.55, tilt: 0.3, speed: -0.00016, phase: 2.2, color: '#2dd4bf' },
-  { width: 1.58, height: 0.7, tilt: -0.42, speed: 0.00012, phase: 4.4, color: '#a78bfa' },
+  { width: 1.25, height: 0.26, tilt: -0.18, speed: 0.00022, phase: 0, color: '#38bdf8' },
+  { width: 1.42, height: 0.43, tilt: 0.28, speed: -0.00016, phase: 2.2, color: '#2dd4bf' },
+  { width: 1.55, height: 0.62, tilt: -0.4, speed: 0.00012, phase: 4.4, color: '#a78bfa' },
+  { width: 1.38, height: 0.78, tilt: 0.12, speed: -0.0001, phase: 1.1, color: '#facc6b' },
 ]
 
 const OBJECTS = [
-  { label: 'PP', color: '#a78bfa' },
-  { label: '.NET', color: '#818cf8' },
-  { label: 'AI', color: '#2dd4bf' },
-  { label: 'API', color: '#67e8f9' },
-  { label: 'DATA', color: '#facc6b' },
+  { label: 'POWER PLATFORM', shortLabel: 'PP', color: '#a78bfa', symbol: '◆' },
+  { label: 'C# / .NET', shortLabel: '.NET', color: '#818cf8', symbol: '</>' },
+  { label: 'AZURE AI', shortLabel: 'AI', color: '#2dd4bf', symbol: '✦' },
+  { label: 'API INTEGRATION', shortLabel: 'API', color: '#67e8f9', symbol: '↔' },
 ]
 
-function projectPoint(point: LandPoint, rotation: number, centerX: number, centerY: number, radius: number) {
-  const longitude = point.longitude + rotation
-  const depth = Math.cos(longitude)
-  return {
-    x: centerX + Math.sin(longitude) * Math.cos(point.latitude) * radius,
-    y: centerY - Math.sin(point.latitude) * radius,
-    depth,
-  }
-}
+function drawBackground(ctx: CanvasRenderingContext2D, width: number, height: number, time: number, image: HTMLImageElement | null) {
+  ctx.fillStyle = '#071321'
+  ctx.fillRect(0, 0, width, height)
 
-function drawStars(ctx: CanvasRenderingContext2D, width: number, height: number, time: number) {
-  for (let i = 0; i < 80; i += 1) {
+  if (image?.complete && image.naturalWidth) {
+    const scale = Math.max(width / image.naturalWidth, height / image.naturalHeight)
+    const imageWidth = image.naturalWidth * scale
+    const imageHeight = image.naturalHeight * scale
+    const cameraScale = 1.015 + Math.sin(time / 4200) * 0.008
+    const driftX = Math.sin(time / 4700) * width * 0.008
+    const driftY = Math.cos(time / 5200) * height * 0.006
+
+    ctx.save()
+    ctx.translate(width / 2 + driftX, height / 2 + driftY)
+    ctx.scale(cameraScale, cameraScale)
+    ctx.globalAlpha = 0.98
+    ctx.drawImage(image, -imageWidth / 2, -imageHeight / 2, imageWidth, imageHeight)
+    ctx.restore()
+  }
+
+  const shade = ctx.createLinearGradient(0, 0, width, height)
+  shade.addColorStop(0, 'rgba(3, 14, 28, 0.48)')
+  shade.addColorStop(0.46, 'rgba(3, 14, 28, 0.08)')
+  shade.addColorStop(1, 'rgba(3, 14, 28, 0.38)')
+  ctx.fillStyle = shade
+  ctx.fillRect(0, 0, width, height)
+
+  const atmosphere = ctx.createRadialGradient(width * 0.67, height * 0.48, 0, width * 0.67, height * 0.48, width * 0.45)
+  atmosphere.addColorStop(0, 'rgba(56, 189, 248, 0.16)')
+  atmosphere.addColorStop(0.55, 'rgba(45, 212, 191, 0.04)')
+  atmosphere.addColorStop(1, 'rgba(56, 189, 248, 0)')
+  ctx.fillStyle = atmosphere
+  ctx.fillRect(0, 0, width, height)
+
+  for (let i = 0; i < 48; i += 1) {
     const x = ((i * 79) % 101) / 100 * width
     const y = ((i * 43 + 13) % 97) / 100 * height
-    const alpha = 0.16 + ((Math.sin(time / 1400 + i) + 1) / 2) * 0.24
+    const alpha = 0.12 + ((Math.sin(time / 1400 + i) + 1) / 2) * 0.2
     ctx.fillStyle = `rgba(173, 224, 255, ${alpha})`
     ctx.fillRect(x, y, i % 7 === 0 ? 1.5 : 1, i % 7 === 0 ? 1.5 : 1)
   }
 }
 
-function drawBackground(ctx: CanvasRenderingContext2D, width: number, height: number, time: number, image: HTMLImageElement | null) {
-  ctx.fillStyle = '#071321'
-  ctx.fillRect(0, 0, width, height)
-  if (image?.complete && image.naturalWidth) {
-    const scale = Math.max(width / image.naturalWidth, height / image.naturalHeight)
-    const imageWidth = image.naturalWidth * scale
-    const imageHeight = image.naturalHeight * scale
-    ctx.globalAlpha = 0.16
-    ctx.drawImage(image, (width - imageWidth) / 2, (height - imageHeight) / 2, imageWidth, imageHeight)
-    ctx.globalAlpha = 1
-    ctx.fillStyle = 'rgba(4, 17, 32, 0.7)'
-    ctx.fillRect(0, 0, width, height)
-  }
-  const glow = ctx.createRadialGradient(width * 0.58, height * 0.5, 0, width * 0.58, height * 0.5, width * 0.7)
-  glow.addColorStop(0, 'rgba(22, 121, 169, 0.18)')
-  glow.addColorStop(0.55, 'rgba(16, 66, 105, 0.06)')
-  glow.addColorStop(1, 'rgba(4, 17, 32, 0)')
-  ctx.fillStyle = glow
-  ctx.fillRect(0, 0, width, height)
-  drawStars(ctx, width, height, time)
+function drawConnection(ctx: CanvasRenderingContext2D, centerX: number, centerY: number, orbitWidth: number, orbitHeight: number, angle: number, color: string) {
+  const pulseX = centerX + Math.cos(angle - 0.4) * orbitWidth
+  const pulseY = centerY + Math.sin(angle - 0.4) * orbitHeight
+  const trailX = centerX + Math.cos(angle - 0.62) * orbitWidth
+  const trailY = centerY + Math.sin(angle - 0.62) * orbitHeight
+  const gradient = ctx.createLinearGradient(trailX, trailY, pulseX, pulseY)
+  gradient.addColorStop(0, `${color}00`)
+  gradient.addColorStop(0.65, `${color}55`)
+  gradient.addColorStop(1, `${color}dd`)
+  ctx.strokeStyle = gradient
+  ctx.lineWidth = 2
+  ctx.beginPath()
+  ctx.moveTo(trailX, trailY)
+  ctx.lineTo(pulseX, pulseY)
+  ctx.stroke()
+  ctx.fillStyle = color
+  ctx.shadowBlur = 16
+  ctx.shadowColor = color
+  ctx.beginPath()
+  ctx.arc(pulseX, pulseY, 3.5, 0, Math.PI * 2)
+  ctx.fill()
+  ctx.shadowBlur = 0
 }
 
-function drawGlobe(ctx: CanvasRenderingContext2D, centerX: number, centerY: number, radius: number, rotation: number) {
-  const atmosphere = ctx.createRadialGradient(centerX - radius * 0.35, centerY - radius * 0.4, radius * 0.15, centerX, centerY, radius * 1.35)
-  atmosphere.addColorStop(0, 'rgba(157, 238, 255, 0.42)')
-  atmosphere.addColorStop(0.38, 'rgba(56, 189, 248, 0.2)')
-  atmosphere.addColorStop(0.72, 'rgba(30, 107, 158, 0.11)')
-  atmosphere.addColorStop(1, 'rgba(56, 189, 248, 0)')
-  ctx.fillStyle = atmosphere
-  ctx.beginPath()
-  ctx.arc(centerX, centerY, radius * 1.35, 0, Math.PI * 2)
-  ctx.fill()
-
-  const sphere = ctx.createRadialGradient(centerX - radius * 0.36, centerY - radius * 0.4, radius * 0.04, centerX + radius * 0.28, centerY + radius * 0.32, radius * 1.15)
-  sphere.addColorStop(0, '#76ddfa')
-  sphere.addColorStop(0.24, '#1979a8')
-  sphere.addColorStop(0.68, '#0a3454')
-  sphere.addColorStop(1, '#041222')
-  ctx.fillStyle = sphere
-  ctx.beginPath()
-  ctx.arc(centerX, centerY, radius, 0, Math.PI * 2)
-  ctx.fill()
+function drawObjectCard(ctx: CanvasRenderingContext2D, x: number, y: number, color: string, label: string, shortLabel: string, symbol: string, radius: number) {
+  const cardWidth = Math.max(74, radius * 0.7)
+  const cardHeight = Math.max(38, radius * 0.34)
+  const iconRadius = Math.max(9, radius * 0.105)
 
   ctx.save()
-  ctx.beginPath()
-  ctx.arc(centerX, centerY, radius - 1, 0, Math.PI * 2)
-  ctx.clip()
-
-  ctx.strokeStyle = 'rgba(157, 238, 255, 0.22)'
+  ctx.translate(x, y)
+  ctx.shadowBlur = 22
+  ctx.shadowColor = `${color}66`
+  const fill = ctx.createLinearGradient(-cardWidth / 2, -cardHeight / 2, cardWidth / 2, cardHeight / 2)
+  fill.addColorStop(0, 'rgba(14, 37, 59, 0.96)')
+  fill.addColorStop(1, 'rgba(5, 17, 31, 0.9)')
+  ctx.fillStyle = fill
+  ctx.strokeStyle = `${color}cc`
   ctx.lineWidth = 1
-  for (let latitude = -0.8; latitude <= 0.8; latitude += 0.4) {
-    const latHeight = Math.cos(latitude) * radius * 0.96
-    ctx.beginPath()
-    ctx.ellipse(centerX, centerY - Math.sin(latitude) * radius, latHeight, radius * 0.18, 0, 0, Math.PI * 2)
-    ctx.stroke()
-  }
-  for (let longitude = 0; longitude < Math.PI; longitude += Math.PI / 4) {
-    const width = Math.abs(Math.cos(longitude + rotation)) * radius
-    ctx.beginPath()
-    ctx.ellipse(centerX, centerY, width, radius, 0, 0, Math.PI * 2)
-    ctx.stroke()
-  }
-
-  LAND_MASSES.forEach((land, index) => {
-    const points = land.map((point) => projectPoint(point, rotation, centerX, centerY, radius))
-    const averageDepth = points.reduce((sum, point) => sum + point.depth, 0) / points.length
-    if (averageDepth < -0.18) return
-    ctx.globalAlpha = 0.38 + averageDepth * 0.22
-    ctx.fillStyle = index % 2 === 0 ? '#2dd4bf' : '#67e8f9'
-    ctx.beginPath()
-    points.forEach((point, pointIndex) => {
-      if (pointIndex === 0) ctx.moveTo(point.x, point.y)
-      else ctx.lineTo(point.x, point.y)
-    })
-    ctx.closePath()
-    ctx.fill()
-  })
-  ctx.globalAlpha = 1
-  ctx.restore()
-
-  ctx.strokeStyle = 'rgba(139, 232, 255, 0.78)'
-  ctx.lineWidth = 1.5
   ctx.beginPath()
-  ctx.arc(centerX, centerY, radius, -2.35, -0.55)
+  ctx.roundRect(-cardWidth / 2, -cardHeight / 2, cardWidth, cardHeight, 7)
+  ctx.fill()
   ctx.stroke()
+  ctx.shadowBlur = 0
+
+  ctx.fillStyle = `${color}22`
+  ctx.beginPath()
+  ctx.arc(-cardWidth / 2 + iconRadius + 8, 0, iconRadius, 0, Math.PI * 2)
+  ctx.fill()
+  ctx.strokeStyle = color
+  ctx.stroke()
+  ctx.fillStyle = color
+  ctx.font = `${Math.max(10, radius * 0.11)}px IBM Plex Mono, monospace`
+  ctx.textAlign = 'center'
+  ctx.textBaseline = 'middle'
+  ctx.fillText(symbol, -cardWidth / 2 + iconRadius + 8, 0)
+
+  ctx.textAlign = 'left'
+  ctx.font = `500 ${Math.max(8, radius * 0.075)}px IBM Plex Mono, monospace`
+  ctx.fillText(shortLabel, -cardWidth / 2 + iconRadius * 2 + 18, -4)
+  ctx.fillStyle = 'rgba(210, 233, 247, 0.58)'
+  ctx.font = `${Math.max(6, radius * 0.047)}px IBM Plex Mono, monospace`
+  ctx.fillText(label, -cardWidth / 2 + iconRadius * 2 + 18, 8)
+  ctx.restore()
 }
 
-function drawOrbitingObjects(ctx: CanvasRenderingContext2D, centerX: number, centerY: number, radius: number, time: number) {
+function drawOrbitingObjects(ctx: CanvasRenderingContext2D, centerX: number, centerY: number, radius: number, time: number, reducedMotion: boolean) {
   ORBITS.forEach((orbit, orbitIndex) => {
     const object = OBJECTS[orbitIndex % OBJECTS.length]
     const orbitWidth = radius * orbit.width
     const orbitHeight = radius * orbit.height
+    const angle = (reducedMotion ? 0.9 : time * orbit.speed) + orbit.phase
+
     ctx.save()
     ctx.translate(centerX, centerY)
     ctx.rotate(orbit.tilt)
-    ctx.strokeStyle = `${orbit.color}55`
+    ctx.strokeStyle = `${orbit.color}66`
     ctx.lineWidth = 1
-    ctx.setLineDash([4, 7])
+    ctx.setLineDash([3, 8])
     ctx.beginPath()
     ctx.ellipse(0, 0, orbitWidth, orbitHeight, 0, 0, Math.PI * 2)
     ctx.stroke()
     ctx.setLineDash([])
-
-    const angle = time * orbit.speed + orbit.phase
-    const x = Math.cos(angle) * orbitWidth
-    const y = Math.sin(angle) * orbitHeight
-    ctx.shadowBlur = 18
-    ctx.shadowColor = object.color
-    ctx.fillStyle = object.color
-    ctx.beginPath()
-    ctx.arc(x, y, Math.max(4, radius * 0.045), 0, Math.PI * 2)
-    ctx.fill()
-    ctx.shadowBlur = 0
     ctx.restore()
 
-    ctx.save()
-    ctx.translate(centerX, centerY)
-    ctx.rotate(orbit.tilt)
-    ctx.translate(x, y)
-    ctx.rotate(-orbit.tilt)
-    ctx.fillStyle = 'rgba(8, 19, 33, 0.92)'
-    ctx.strokeStyle = object.color
-    ctx.lineWidth = 1
-    const boxWidth = Math.max(42, radius * 0.42)
-    const boxHeight = Math.max(20, radius * 0.18)
-    ctx.beginPath()
-    ctx.roundRect(-boxWidth / 2, -boxHeight / 2, boxWidth, boxHeight, 5)
-    ctx.fill()
-    ctx.stroke()
-    ctx.fillStyle = object.color
-    ctx.font = `${Math.max(9, radius * 0.1)}px IBM Plex Mono, monospace`
-    ctx.textAlign = 'center'
-    ctx.textBaseline = 'middle'
-    ctx.fillText(object.label, 0, 0)
-    ctx.restore()
+    drawConnection(ctx, centerX, centerY, orbitWidth, orbitHeight, angle, orbit.color)
+    const objectX = centerX + Math.cos(angle) * orbitWidth
+    const objectY = centerY + Math.sin(angle) * orbitHeight
+    drawObjectCard(ctx, objectX, objectY, object.color, object.label, object.shortLabel, object.symbol, radius)
   })
 }
 
@@ -257,12 +193,10 @@ export default function HeroCanvas({ src, label }: HeroCanvasProps) {
       if (width && height) {
         context.clearRect(0, 0, width, height)
         drawBackground(context, width, height, time, imageRef.current)
-        const radius = Math.min(width, height) * 0.28
-        const centerX = width * 0.56
-        const centerY = height * 0.52
-        const rotation = reducedMotion ? 0.35 : time * 0.00012
-        drawGlobe(context, centerX, centerY, radius, rotation)
-        drawOrbitingObjects(context, centerX, centerY, radius, reducedMotion ? 0 : time)
+        const radius = Math.min(width, height) * 0.22
+        const centerX = width * 0.67
+        const centerY = height * 0.49
+        drawOrbitingObjects(context, centerX, centerY, radius, time, reducedMotion)
       }
       if (!reducedMotion) frameRef.current = window.requestAnimationFrame(render)
     }

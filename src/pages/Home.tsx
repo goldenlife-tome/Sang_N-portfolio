@@ -9,9 +9,15 @@ export default function Home() {
 
   return (
     <>
-      <section className="hero">
+      <section className="hero hero--immersive">
+        <div className="hero__canvas-bg">
+          <HeroCanvas
+            src="/assets/personal/homepage-concept-illustration.webp"
+            label="Conceptual illustration of a connected globe and linked enterprise technology scenes representing cloud platforms, automation, data and AI working as one architecture."
+          />
+        </div>
         <div className="container hero__grid">
-          <div>
+          <div className="hero__copy">
             <span className="hero__tagline">{homepageCopy.tagline}</span>
             <h1>{homepageCopy.headline}</h1>
             <p className="hero__support">{homepageCopy.supporting}</p>
@@ -24,12 +30,6 @@ export default function Home() {
                 {homepageCopy.secondaryAction}
               </Link>
             </div>
-          </div>
-          <div className="hero__art">
-            <HeroCanvas
-              src="/assets/personal/homepage-concept-illustration.webp"
-              label="Conceptual illustration of a connected globe and linked enterprise technology scenes representing cloud platforms, automation, data and AI working as one architecture."
-            />
           </div>
         </div>
       </section>

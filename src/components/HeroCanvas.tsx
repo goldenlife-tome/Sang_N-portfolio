@@ -1,7 +1,6 @@
 import { useEffect, useRef } from 'react'
 
 interface HeroCanvasProps {
-  src: string
   label: string
 }
 
@@ -11,299 +10,226 @@ interface CanvasSize {
   ratio: number
 }
 
-interface Particle {
-  seedX: number
-  seedY: number
-  radius: number
+interface Star {
+  x: number
+  y: number
+  size: number
   depth: number
   phase: number
   speed: number
 }
 
-interface Spark {
-  angle: number
-  distance: number
-  speed: number
-  radius: number
+interface Planet {
+  x: number
+  y: number
+  size: number
+  color: string
+  highlight: string
   phase: number
+  speed: number
+  ring?: boolean
 }
 
-const ORBITS = [
-  { width: 1.32, height: 0.3, tilt: -0.16, speed: 0.00024, phase: 0, color: '#67e8f9' },
-  { width: 1.5, height: 0.52, tilt: 0.22, speed: -0.00017, phase: 2.2, color: '#5eead4' },
-  { width: 1.66, height: 0.74, tilt: -0.36, speed: 0.00013, phase: 4.4, color: '#f0abfc' },
-  { width: 1.48, height: 0.88, tilt: 0.1, speed: -0.00011, phase: 1.1, color: '#fde68a' },
+const STARS: Star[] = Array.from({ length: 220 }, (_, index) => ({
+  x: ((index * 83 + 17) % 211) / 211,
+  y: ((index * 47 + 29) % 223) / 223,
+  size: 0.35 + ((index * 17) % 11) / 7,
+  depth: 0.25 + ((index * 31) % 13) / 15,
+  phase: index * 0.73,
+  speed: 650 + ((index * 67) % 1500),
+}))
+
+const PLANETS: Planet[] = [
+  { x: 0.12, y: 0.29, size: 13, color: '#d7e7ff', highlight: '#ffffff', phase: 0.4, speed: 0.00012 },
+  { x: 0.2, y: 0.51, size: 11, color: '#6ee7b7', highlight: '#ecfccb', phase: 2.8, speed: -0.00016, ring: true },
+  { x: 0.81, y: 0.34, size: 15, color: '#fbbf24', highlight: '#fff7ed', phase: 1.4, speed: 0.00014 },
+  { x: 0.9, y: 0.56, size: 10, color: '#fb7185', highlight: '#ffe4e6', phase: 4.2, speed: -0.00018 },
+  { x: 0.68, y: 0.62, size: 22, color: '#f97316', highlight: '#fef3c7', phase: 3.1, speed: 0.0001, ring: true },
+  { x: 0.29, y: 0.69, size: 9, color: '#67e8f9', highlight: '#ecfeff', phase: 5.2, speed: 0.00021 },
 ]
 
-const OBJECTS = [
-  { label: 'POWER PLATFORM', shortLabel: 'PP', color: '#a78bfa', symbol: '◆' },
-  { label: 'C# / .NET', shortLabel: '.NET', color: '#818cf8', symbol: '</>' },
-  { label: 'AZURE AI', shortLabel: 'AI', color: '#2dd4bf', symbol: '✦' },
-  { label: 'API INTEGRATION', shortLabel: 'API', color: '#67e8f9', symbol: '↔' },
+const NODES = [
+  { label: 'PP', color: '#c4b5fd', phase: 0.4, radius: 0.32 },
+  { label: '.NET', color: '#93c5fd', phase: 2.2, radius: 0.42 },
+  { label: 'AI', color: '#5eead4', phase: 4.1, radius: 0.5 },
+  { label: 'API', color: '#fde68a', phase: 5.5, radius: 0.58 },
 ]
 
-const STAR_COUNT = 140
-const SPARK_COUNT = 26
+function drawNebula(ctx: CanvasRenderingContext2D, width: number, height: number, time: number, shiftX: number, shiftY: number) {
+  ctx.fillStyle = '#020617'
+  ctx.fillRect(0, 0, width, height)
 
-function createParticles(): Particle[] {
-  return Array.from({ length: STAR_COUNT }, (_, i) => ({
-    seedX: ((i * 79 + 31) % 197) / 197,
-    seedY: ((i * 43 + 71) % 199) / 199,
-    radius: 0.5 + ((i * 13) % 7) / 6,
-    depth: 0.3 + ((i * 29) % 10) / 14,
-    phase: (i * 0.61) % (Math.PI * 2),
-    speed: 900 + ((i * 53) % 900),
-  }))
+  const haze = ctx.createRadialGradient(width * 0.47 + shiftX, height * 0.56 + shiftY, 0, width * 0.47, height * 0.56, width * 0.72)
+  haze.addColorStop(0, 'rgba(24, 71, 150, 0.34)')
+  haze.addColorStop(0.44, 'rgba(19, 52, 122, 0.2)')
+  haze.addColorStop(1, 'rgba(2, 6, 23, 0)')
+  ctx.fillStyle = haze
+  ctx.fillRect(0, 0, width, height)
+
+  const blueCloud = ctx.createRadialGradient(width * 0.84 + Math.sin(time / 5200) * 20, height * 0.22, 0, width * 0.84, height * 0.22, width * 0.46)
+  blueCloud.addColorStop(0, 'rgba(73, 126, 219, 0.2)')
+  blueCloud.addColorStop(0.45, 'rgba(36, 78, 169, 0.08)')
+  blueCloud.addColorStop(1, 'rgba(36, 78, 169, 0)')
+  ctx.fillStyle = blueCloud
+  ctx.fillRect(0, 0, width, height)
+
+  const violetCloud = ctx.createRadialGradient(width * 0.14, height * 0.73 + Math.cos(time / 4100) * 16, 0, width * 0.14, height * 0.73, width * 0.38)
+  violetCloud.addColorStop(0, 'rgba(79, 70, 229, 0.13)')
+  violetCloud.addColorStop(1, 'rgba(79, 70, 229, 0)')
+  ctx.fillStyle = violetCloud
+  ctx.fillRect(0, 0, width, height)
 }
 
-function createSparks(): Spark[] {
-  return Array.from({ length: SPARK_COUNT }, (_, i) => ({
-    angle: (i * 0.97) % (Math.PI * 2),
-    distance: 0.62 + ((i * 23) % 10) / 26,
-    speed: 0.00028 + ((i * 37) % 10) / 26000,
-    radius: 0.7 + ((i * 11) % 8) / 6,
-    phase: (i * 1.3) % (Math.PI * 2),
-  }))
-}
-
-function drawStars(ctx: CanvasRenderingContext2D, width: number, height: number, time: number, shiftX: number, shiftY: number, particles: Particle[]) {
+function drawStars(ctx: CanvasRenderingContext2D, width: number, height: number, time: number, shiftX: number, shiftY: number) {
   ctx.save()
   ctx.translate(shiftX, shiftY)
-  for (let i = 0; i < particles.length; i += 1) {
-    const particle = particles[i]
-    const twinkle = (Math.sin(time / particle.speed + particle.phase) + 1) / 2
-    const alpha = (0.08 + twinkle * 0.55) * (0.35 + particle.depth * 0.65)
-    const size = particle.radius * (0.7 + twinkle * 0.5)
-    ctx.fillStyle = `rgba(186, 230, 253, ${alpha.toFixed(3)})`
+  STARS.forEach((star) => {
+    const twinkle = (Math.sin(time / star.speed + star.phase) + 1) / 2
+    const alpha = 0.12 + twinkle * 0.68 * star.depth
+    const size = star.size * (0.72 + twinkle * 0.54)
+    const x = star.x * width
+    const y = star.y * height
+    ctx.fillStyle = `rgba(224, 242, 254, ${alpha.toFixed(3)})`
     ctx.beginPath()
-    ctx.arc(particle.seedX * width, particle.seedY * height, size, 0, Math.PI * 2)
+    ctx.arc(x, y, size, 0, Math.PI * 2)
     ctx.fill()
-    if (particle.radius > 1.4 && twinkle > 0.72) {
-      ctx.strokeStyle = `rgba(186, 230, 253, ${(alpha * 0.5).toFixed(3)})`
+    if (star.size > 1.45 && twinkle > 0.72) {
+      ctx.strokeStyle = `rgba(191, 219, 254, ${(alpha * 0.48).toFixed(3)})`
       ctx.lineWidth = 1
-      const ray = size * 3.2
+      const ray = size * 4
       ctx.beginPath()
-      ctx.moveTo(particle.seedX * width - ray, particle.seedY * height)
-      ctx.lineTo(particle.seedX * width + ray, particle.seedY * height)
-      ctx.moveTo(particle.seedX * width, particle.seedY * height - ray)
-      ctx.lineTo(particle.seedX * width, particle.seedY * height + ray)
+      ctx.moveTo(x - ray, y)
+      ctx.lineTo(x + ray, y)
+      ctx.moveTo(x, y - ray)
+      ctx.lineTo(x, y + ray)
       ctx.stroke()
     }
-  }
+  })
   ctx.restore()
 }
 
-function drawSparkles(ctx: CanvasRenderingContext2D, centerX: number, centerY: number, globeRadius: number, time: number, parallaxX: number, parallaxY: number, sparks: Spark[]) {
+function drawPlanet(ctx: CanvasRenderingContext2D, planet: Planet, width: number, height: number, time: number, shiftX: number, shiftY: number) {
+  const x = planet.x * width + Math.sin(time * planet.speed + planet.phase) * 12 + shiftX
+  const y = planet.y * height + Math.cos(time * planet.speed * 0.8 + planet.phase) * 8 + shiftY
+  const radius = planet.size * Math.min(1.25, Math.max(0.78, width / 1200))
+
   ctx.save()
-  ctx.translate(centerX + parallaxX * 14, centerY + parallaxY * 10)
-  for (let i = 0; i < sparks.length; i += 1) {
-    const spark = sparks[i]
-    const angle = spark.angle + time * spark.speed
-    const x = Math.cos(angle) * globeRadius * spark.distance
-    const y = Math.sin(angle) * globeRadius * spark.distance * 0.96
-    const twinkle = (Math.sin(time / 620 + spark.phase) + 1) / 2
-    const alpha = 0.18 + twinkle * 0.7
-    ctx.fillStyle = i % 3 === 0 ? `rgba(240, 171, 252, ${alpha.toFixed(3)})` : `rgba(186, 230, 253, ${alpha.toFixed(3)})`
-    ctx.beginPath()
-    ctx.arc(x, y, spark.radius * (0.6 + twinkle * 0.7), 0, Math.PI * 2)
-    ctx.fill()
-  }
-  ctx.restore()
-}
-
-function drawEarth(
-  ctx: CanvasRenderingContext2D,
-  centerX: number,
-  centerY: number,
-  globeRadius: number,
-  time: number,
-  image: HTMLImageElement | null,
-  parallaxX: number,
-  parallaxY: number,
-) {
-  const x = centerX + parallaxX * 16
-  const y = centerY + parallaxY * 12
-
-  const glow = ctx.createRadialGradient(x, y, globeRadius * 0.72, x, y, globeRadius * 1.9)
-  glow.addColorStop(0, 'rgba(56, 189, 248, 0.22)')
-  glow.addColorStop(0.6, 'rgba(94, 234, 212, 0.07)')
-  glow.addColorStop(1, 'rgba(56, 189, 248, 0)')
+  ctx.shadowBlur = radius * 2.8
+  ctx.shadowColor = planet.color
+  const glow = ctx.createRadialGradient(x - radius * 0.35, y - radius * 0.45, 0, x, y, radius * 1.2)
+  glow.addColorStop(0, planet.highlight)
+  glow.addColorStop(0.28, planet.color)
+  glow.addColorStop(1, '#07142e')
   ctx.fillStyle = glow
-  ctx.fillRect(x - globeRadius * 2, y - globeRadius * 2, globeRadius * 4, globeRadius * 4)
-
-  ctx.save()
   ctx.beginPath()
-  ctx.arc(x, y, globeRadius, 0, Math.PI * 2)
-  ctx.clip()
-
-  if (image?.complete && image.naturalWidth) {
-    const textureHeight = globeRadius * 2
-    const textureWidth = (image.naturalWidth / image.naturalHeight) * textureHeight
-    const scroll = ((time * 0.014) % textureWidth + textureWidth) % textureWidth
-    const columns = Math.min(120, Math.max(48, Math.round(globeRadius / 1.6)))
-    const columnWidth = (globeRadius * 2) / columns
-    for (let i = 0; i < columns; i += 1) {
-      const targetX = x - globeRadius + i * columnWidth
-      const normalized = (i + 0.5) / columns - 0.5
-      const cosLon = Math.cos(normalized * Math.PI / 2)
-      if (cosLon <= 0.02) continue
-      const sourceX = ((scroll / textureWidth) * image.naturalWidth + (i / columns) * image.naturalWidth) % image.naturalWidth
-      const sourceWidth = image.naturalWidth / columns
-      const columnHeight = textureHeight * cosLon
-      ctx.drawImage(
-        image,
-        sourceX,
-        0,
-        Math.max(1, sourceWidth),
-        image.naturalHeight,
-        targetX,
-        y - columnHeight / 2,
-        columnWidth + 0.8,
-        columnHeight,
-      )
-    }
-  } else {
-    const fallback = ctx.createLinearGradient(x - globeRadius, y - globeRadius, x + globeRadius, y + globeRadius)
-    fallback.addColorStop(0, '#0b3a5c')
-    fallback.addColorStop(1, '#123a63')
-    ctx.fillStyle = fallback
-    ctx.fillRect(x - globeRadius, y - globeRadius, globeRadius * 2, globeRadius * 2)
-  }
-
-  const limb = ctx.createRadialGradient(x - globeRadius * 0.3, y - globeRadius * 0.35, globeRadius * 0.15, x, y, globeRadius * 1.02)
-  limb.addColorStop(0, 'rgba(255, 255, 255, 0.14)')
-  limb.addColorStop(0.55, 'rgba(255, 255, 255, 0)')
-  limb.addColorStop(1, 'rgba(2, 10, 24, 0.55)')
-  ctx.fillStyle = limb
-  ctx.fillRect(x - globeRadius, y - globeRadius, globeRadius * 2, globeRadius * 2)
-
-  const highlight = ctx.createRadialGradient(x + globeRadius * 0.32, y - globeRadius * 0.4, 0, x + globeRadius * 0.32, y - globeRadius * 0.4, globeRadius * 0.85)
-  highlight.addColorStop(0, 'rgba(173, 232, 255, 0.22)')
-  highlight.addColorStop(1, 'rgba(173, 232, 255, 0)')
-  ctx.fillStyle = highlight
-  ctx.fillRect(x - globeRadius, y - globeRadius, globeRadius * 2, globeRadius * 2)
-  ctx.restore()
-
-  ctx.strokeStyle = 'rgba(125, 211, 252, 0.35)'
-  ctx.lineWidth = 1.2
-  ctx.beginPath()
-  ctx.arc(x, y, globeRadius + 1, 0, Math.PI * 2)
-  ctx.stroke()
-}
-
-function drawConnection(ctx: CanvasRenderingContext2D, centerX: number, centerY: number, orbitWidth: number, orbitHeight: number, angle: number, color: string) {
-  const pulseX = centerX + Math.cos(angle - 0.4) * orbitWidth
-  const pulseY = centerY + Math.sin(angle - 0.4) * orbitHeight
-  const trailX = centerX + Math.cos(angle - 0.62) * orbitWidth
-  const trailY = centerY + Math.sin(angle - 0.62) * orbitHeight
-  const gradient = ctx.createLinearGradient(trailX, trailY, pulseX, pulseY)
-  gradient.addColorStop(0, `${color}00`)
-  gradient.addColorStop(0.65, `${color}55`)
-  gradient.addColorStop(1, `${color}dd`)
-  ctx.strokeStyle = gradient
-  ctx.lineWidth = 2
-  ctx.beginPath()
-  ctx.moveTo(trailX, trailY)
-  ctx.lineTo(pulseX, pulseY)
-  ctx.stroke()
-  ctx.fillStyle = color
-  ctx.shadowBlur = 16
-  ctx.shadowColor = color
-  ctx.beginPath()
-  ctx.arc(pulseX, pulseY, 3.5, 0, Math.PI * 2)
+  ctx.arc(x, y, radius, 0, Math.PI * 2)
   ctx.fill()
   ctx.shadowBlur = 0
-}
 
-function drawObjectCard(ctx: CanvasRenderingContext2D, x: number, y: number, color: string, label: string, shortLabel: string, symbol: string, radius: number) {
-  const cardWidth = Math.max(74, radius * 0.7)
-  const cardHeight = Math.max(38, radius * 0.34)
-  const iconRadius = Math.max(9, radius * 0.105)
-
-  ctx.save()
-  ctx.translate(x, y)
-  ctx.shadowBlur = 22
-  ctx.shadowColor = `${color}66`
-  const fill = ctx.createLinearGradient(-cardWidth / 2, -cardHeight / 2, cardWidth / 2, cardHeight / 2)
-  fill.addColorStop(0, 'rgba(14, 37, 59, 0.96)')
-  fill.addColorStop(1, 'rgba(5, 17, 31, 0.9)')
-  ctx.fillStyle = fill
-  ctx.strokeStyle = `${color}cc`
-  ctx.lineWidth = 1
-  ctx.beginPath()
-  ctx.roundRect(-cardWidth / 2, -cardHeight / 2, cardWidth, cardHeight, 7)
-  ctx.fill()
-  ctx.stroke()
-  ctx.shadowBlur = 0
-
-  ctx.fillStyle = `${color}22`
-  ctx.beginPath()
-  ctx.arc(-cardWidth / 2 + iconRadius + 8, 0, iconRadius, 0, Math.PI * 2)
-  ctx.fill()
-  ctx.strokeStyle = color
-  ctx.stroke()
-  ctx.fillStyle = color
-  ctx.font = `${Math.max(10, radius * 0.11)}px IBM Plex Mono, monospace`
-  ctx.textAlign = 'center'
-  ctx.textBaseline = 'middle'
-  ctx.fillText(symbol, -cardWidth / 2 + iconRadius + 8, 0)
-
-  ctx.textAlign = 'left'
-  ctx.font = `500 ${Math.max(8, radius * 0.075)}px IBM Plex Mono, monospace`
-  ctx.fillText(shortLabel, -cardWidth / 2 + iconRadius * 2 + 18, -4)
-  ctx.fillStyle = 'rgba(210, 233, 247, 0.58)'
-  ctx.font = `${Math.max(6, radius * 0.047)}px IBM Plex Mono, monospace`
-  ctx.fillText(label, -cardWidth / 2 + iconRadius * 2 + 18, 8)
-  ctx.restore()
-}
-
-function drawOrbitingObjects(
-  ctx: CanvasRenderingContext2D,
-  centerX: number,
-  centerY: number,
-  radius: number,
-  time: number,
-  reducedMotion: boolean,
-  parallaxX: number,
-  parallaxY: number,
-) {
-  const orbitCenterX = centerX + parallaxX * 24
-  const orbitCenterY = centerY + parallaxY * 18
-
-  ORBITS.forEach((orbit, orbitIndex) => {
-    const object = OBJECTS[orbitIndex % OBJECTS.length]
-    const orbitWidth = radius * orbit.width
-    const orbitHeight = radius * orbit.height
-    const angle = (reducedMotion ? 0.9 : time * orbit.speed) + orbit.phase
-
-    ctx.save()
-    ctx.translate(orbitCenterX, orbitCenterY)
-    ctx.rotate(orbit.tilt)
-    ctx.strokeStyle = `${orbit.color}66`
-    ctx.lineWidth = 1
-    ctx.setLineDash([3, 8])
+  if (planet.ring) {
+    ctx.strokeStyle = `${planet.color}99`
+    ctx.lineWidth = 1.2
     ctx.beginPath()
-    ctx.ellipse(0, 0, orbitWidth, orbitHeight, 0, 0, Math.PI * 2)
+    ctx.ellipse(x, y, radius * 1.9, radius * 0.52, -0.22, 0, Math.PI * 2)
     ctx.stroke()
-    ctx.setLineDash([])
-    ctx.restore()
+  }
+  ctx.restore()
+}
 
-    drawConnection(ctx, orbitCenterX, orbitCenterY, orbitWidth, orbitHeight, angle, orbit.color)
-    const objectX = orbitCenterX + Math.cos(angle) * orbitWidth
-    const objectY = orbitCenterY + Math.sin(angle) * orbitHeight
-    drawObjectCard(ctx, objectX, objectY, object.color, object.label, object.shortLabel, object.symbol, radius)
+function drawHorizon(ctx: CanvasRenderingContext2D, width: number, height: number, shiftX: number, shiftY: number) {
+  const centerX = width * 0.5 + shiftX * 0.25
+  const centerY = height * 1.16 + shiftY * 0.2
+  const radiusX = width * 0.84
+  const radiusY = height * 0.48
+
+  ctx.save()
+  ctx.beginPath()
+  ctx.moveTo(centerX - radiusX, centerY)
+  ctx.ellipse(centerX, centerY, radiusX, radiusY, 0, Math.PI, Math.PI * 2)
+  ctx.lineTo(centerX + radiusX, height)
+  ctx.lineTo(centerX - radiusX, height)
+  ctx.closePath()
+  const surface = ctx.createLinearGradient(0, centerY - radiusY, 0, height)
+  surface.addColorStop(0, 'rgba(25, 74, 154, 0.3)')
+  surface.addColorStop(0.45, 'rgba(9, 32, 89, 0.52)')
+  surface.addColorStop(1, 'rgba(2, 6, 23, 0.96)')
+  ctx.fillStyle = surface
+  ctx.fill()
+
+  const edge = ctx.createLinearGradient(0, 0, width, 0)
+  edge.addColorStop(0, 'rgba(56, 189, 248, 0)')
+  edge.addColorStop(0.22, 'rgba(147, 197, 253, 0.6)')
+  edge.addColorStop(0.5, 'rgba(224, 242, 254, 0.95)')
+  edge.addColorStop(0.78, 'rgba(147, 197, 253, 0.6)')
+  edge.addColorStop(1, 'rgba(56, 189, 248, 0)')
+  ctx.strokeStyle = edge
+  ctx.lineWidth = 1.3
+  ctx.shadowBlur = 18
+  ctx.shadowColor = '#93c5fd'
+  ctx.beginPath()
+  ctx.ellipse(centerX, centerY, radiusX, radiusY, 0, Math.PI, Math.PI * 2)
+  ctx.stroke()
+  ctx.shadowBlur = 0
+  ctx.restore()
+
+  ctx.save()
+  ctx.translate(shiftX * 0.35, shiftY * 0.18)
+  for (let index = 0; index < 5; index += 1) {
+    ctx.strokeStyle = `rgba(96, 165, 250, ${0.12 - index * 0.014})`
+    ctx.lineWidth = 1
+    ctx.beginPath()
+    ctx.ellipse(centerX, centerY + index * 24, radiusX * (0.88 + index * 0.05), radiusY * (0.92 + index * 0.025), 0, Math.PI, Math.PI * 2)
+    ctx.stroke()
+  }
+  ctx.restore()
+
+  const horizonGlow = ctx.createRadialGradient(width * 0.5, centerY - radiusY * 0.06, 0, width * 0.5, centerY, width * 0.42)
+  horizonGlow.addColorStop(0, 'rgba(125, 211, 252, 0.34)')
+  horizonGlow.addColorStop(0.32, 'rgba(96, 165, 250, 0.1)')
+  horizonGlow.addColorStop(1, 'rgba(96, 165, 250, 0)')
+  ctx.fillStyle = horizonGlow
+  ctx.fillRect(0, centerY - radiusY * 0.5, width, radiusY * 0.7)
+}
+
+function drawNodes(ctx: CanvasRenderingContext2D, width: number, height: number, time: number, reducedMotion: boolean, shiftX: number, shiftY: number) {
+  const centerX = width * 0.5 + shiftX * 0.5
+  const centerY = height * 0.85 + shiftY * 0.3
+  const baseRadius = Math.min(width, height) * 0.39
+
+  NODES.forEach((node, index) => {
+    const angle = (reducedMotion ? 1.3 : time * (index % 2 === 0 ? 0.00012 : -0.0001)) + node.phase
+    const x = centerX + Math.cos(angle) * baseRadius * node.radius
+    const y = centerY + Math.sin(angle) * baseRadius * node.radius * 0.28
+    const pulse = 0.8 + (Math.sin(time / 480 + index) + 1) * 0.12
+
+    ctx.strokeStyle = `${node.color}45`
+    ctx.lineWidth = 1
+    ctx.beginPath()
+    ctx.moveTo(centerX, centerY)
+    ctx.lineTo(x, y)
+    ctx.stroke()
+
+    ctx.shadowBlur = 16
+    ctx.shadowColor = node.color
+    ctx.fillStyle = node.color
+    ctx.beginPath()
+    ctx.arc(x, y, 3.5 * pulse, 0, Math.PI * 2)
+    ctx.fill()
+    ctx.shadowBlur = 0
+
+    ctx.fillStyle = 'rgba(224, 242, 254, 0.68)'
+    ctx.font = '600 10px IBM Plex Mono, monospace'
+    ctx.textAlign = 'center'
+    ctx.fillText(node.label, x, y - 10)
   })
 }
 
-export default function HeroCanvas({ src, label }: HeroCanvasProps) {
+export default function HeroCanvas({ label }: HeroCanvasProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null)
   const frameRef = useRef<number | null>(null)
-  const imageRef = useRef<HTMLImageElement | null>(null)
   const sizeRef = useRef<CanvasSize>({ width: 0, height: 0, ratio: 1 })
   const pointerRef = useRef({ x: 0, y: 0 })
   const smoothRef = useRef({ x: 0, y: 0 })
-  const particlesRef = useRef<Particle[]>(createParticles())
-  const sparksRef = useRef<Spark[]>(createSparks())
 
   useEffect(() => {
     const canvas = canvasRef.current
@@ -313,9 +239,6 @@ export default function HeroCanvas({ src, label }: HeroCanvasProps) {
 
     let reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     let mounted = true
-    const image = new Image()
-    imageRef.current = image
-    image.src = src
 
     const resize = () => {
       const rect = canvas.getBoundingClientRect()
@@ -332,27 +255,20 @@ export default function HeroCanvas({ src, label }: HeroCanvasProps) {
       if (width && height) {
         const target = pointerRef.current
         const smooth = smoothRef.current
-        smooth.x += (target.x - smooth.x) * (reducedMotion ? 0 : 0.06)
-        smooth.y += (target.y - smooth.y) * (reducedMotion ? 0 : 0.06)
-
+        smooth.x += (target.x - smooth.x) * (reducedMotion ? 0 : 0.055)
+        smooth.y += (target.y - smooth.y) * (reducedMotion ? 0 : 0.055)
         const parallaxX = reducedMotion ? 0 : smooth.x
         const parallaxY = reducedMotion ? 0 : smooth.y
-
-        const shiftX = -parallaxX * 20
-        const shiftY = -parallaxY * 14
+        const shiftX = -parallaxX * 22
+        const shiftY = -parallaxY * 16
+        const animationTime = reducedMotion ? 12000 : time
 
         context.clearRect(0, 0, width, height)
-        context.fillStyle = '#071321'
-        context.fillRect(0, 0, width, height)
-        drawStars(context, width, height, time, shiftX, shiftY, particlesRef.current)
-
-        const globeRadius = Math.min(width, height) * 0.21
-        const centerX = width * 0.68
-        const centerY = height * 0.48
-
-        drawEarth(context, centerX, centerY, globeRadius, reducedMotion ? 9000 : time, imageRef.current, parallaxX, parallaxY)
-        drawSparkles(context, centerX, centerY, globeRadius, time, parallaxX, parallaxY, sparksRef.current)
-        drawOrbitingObjects(context, centerX, centerY, globeRadius, time, reducedMotion, parallaxX, parallaxY)
+        drawNebula(context, width, height, animationTime, shiftX, shiftY)
+        drawStars(context, width, height, animationTime, shiftX, shiftY)
+        PLANETS.forEach((planet) => drawPlanet(context, planet, width, height, animationTime, shiftX, shiftY))
+        drawHorizon(context, width, height, shiftX, shiftY)
+        drawNodes(context, width, height, animationTime, reducedMotion, shiftX, shiftY)
       }
       if (!reducedMotion) frameRef.current = window.requestAnimationFrame(render)
     }
@@ -360,8 +276,6 @@ export default function HeroCanvas({ src, label }: HeroCanvasProps) {
     const observer = new ResizeObserver(resize)
     observer.observe(canvas)
     resize()
-    const onLoad = () => render(performance.now())
-    image.addEventListener('load', onLoad)
     render(performance.now())
 
     const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)')
@@ -377,9 +291,10 @@ export default function HeroCanvas({ src, label }: HeroCanvasProps) {
 
     const onPointerMove = (event: PointerEvent) => {
       const rect = canvas.getBoundingClientRect()
-      const x = (event.clientX - rect.left) / rect.width - 0.5
-      const y = (event.clientY - rect.top) / rect.height - 0.5
-      pointerRef.current = { x: x * 2, y: y * 2 }
+      pointerRef.current = {
+        x: ((event.clientX - rect.left) / rect.width - 0.5) * 2,
+        y: ((event.clientY - rect.top) / rect.height - 0.5) * 2,
+      }
     }
     const onPointerLeave = () => {
       pointerRef.current = { x: 0, y: 0 }
@@ -394,9 +309,8 @@ export default function HeroCanvas({ src, label }: HeroCanvasProps) {
       canvas.removeEventListener('pointermove', onPointerMove)
       canvas.removeEventListener('pointerleave', onPointerLeave)
       if (frameRef.current !== null) window.cancelAnimationFrame(frameRef.current)
-      image.removeEventListener('load', onLoad)
     }
-  }, [src])
+  }, [])
 
   return (
     <div className="hero__canvas-wrap" role="img" aria-label={label}>

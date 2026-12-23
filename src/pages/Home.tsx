@@ -11,10 +11,7 @@ export default function Home() {
     <>
       <section className="hero hero--immersive">
         <div className="hero__canvas-bg">
-          <HeroCanvas
-            src="/assets/personal/homepage-concept-illustration.webp"
-            label="Conceptual illustration of a connected globe and linked enterprise technology scenes representing cloud platforms, automation, data and AI working as one architecture."
-          />
+          <HeroCanvas label="Animated space scene representing connected enterprise architecture, cloud platforms, automation, data and AI working as one system." />
         </div>
         <div className="container hero__grid">
           <div className="hero__copy">
@@ -29,6 +26,11 @@ export default function Home() {
               <Link to="/architecture" className="btn btn--ghost">
                 {homepageCopy.secondaryAction}
               </Link>
+            </div>
+            <div className="hero__proof" aria-label="Portfolio contents">
+              <span>13 case studies</span>
+              <span>7 interactive labs</span>
+              <span>Draft review required</span>
             </div>
           </div>
         </div>

@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
+import AmbientCanvas from './AmbientCanvas'
 
 const NAV_ITEMS = [
   { to: '/', label: 'Home', end: true },
@@ -87,8 +88,67 @@ function Footer() {
   )
 }
 
+function useVisualMotion() {
+  const { pathname } = useLocation()
+
+  useEffect(() => {
+    document.documentElement.classList.add('motion-ready')
+    const targets = Array.from(document.querySelectorAll<HTMLElement>('main section, main .panel, main .card, main .demo, main .stat'))
+    targets.forEach((target, index) => {
+      target.classList.add('reveal-target', 'surface-interactive')
+      target.style.setProperty('--reveal-index', String(index % 6))
+    })
+
+    if (!('IntersectionObserver' in window)) {
+      targets.forEach((target) => target.classList.add('is-visible'))
+      return
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible')
+          observer.unobserve(entry.target)
+        }
+      })
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 })
+
+    targets.forEach((target) => observer.observe(target))
+
+    const cleanupTilt: Array<() => void> = []
+    targets.forEach((target) => {
+      const onMove = (event: PointerEvent) => {
+        const rect = target.getBoundingClientRect()
+        const x = (event.clientX - rect.left) / rect.width
+        const y = (event.clientY - rect.top) / rect.height
+        target.style.setProperty('--pointer-x', `${Math.round(x * 100)}%`)
+        target.style.setProperty('--pointer-y', `${Math.round(y * 100)}%`)
+        target.style.setProperty('--tilt-x', `${(0.5 - y) * 1.8}deg`)
+        target.style.setProperty('--tilt-y', `${(x - 0.5) * 1.8}deg`)
+      }
+      const onLeave = () => {
+        target.style.setProperty('--tilt-x', '0deg')
+        target.style.setProperty('--tilt-y', '0deg')
+      }
+      target.addEventListener('pointermove', onMove)
+      target.addEventListener('pointerleave', onLeave)
+      cleanupTilt.push(() => {
+        target.removeEventListener('pointermove', onMove)
+        target.removeEventListener('pointerleave', onLeave)
+      })
+    })
+
+    return () => {
+      observer.disconnect()
+      cleanupTilt.forEach((cleanup) => cleanup())
+    }
+  }, [pathname])
+}
+
 export default function Layout() {
   useScrollReset()
+  useVisualMotion()
+  const { pathname } = useLocation()
   return (
     <>
       <a className="skip-link" href="#main-content">
@@ -101,8 +161,11 @@ export default function Layout() {
         </div>
       </div>
       <Header />
+      <AmbientCanvas />
       <main id="main-content">
-        <Outlet />
+        <div className="page-shell" key={pathname}>
+          <Outlet />
+        </div>
       </main>
       <Footer />
     </>

@@ -13,11 +13,12 @@
 
 ## Visual design & UX direction
 
-- Homepage hero is a fully generated cinematic deep-space scene (Fountain-inspired direction — cue only, not copied), now the third iteration: user rejected both earlier image-drift and Earth-texture treatments.
-  - Entirely procedural canvas — no image assets in the hero; centered oversized headline and actions instead of a split/boxed layout.
-  - Dark navy cosmic background with animated nebula haze, 220 twinkling stars with occasional flares.
-  - Floating glowing planets with rings, large luminous planetary horizon across the lower half, orbit lines with four labeled architecture nodes (PP, .NET, AI, API).
-  - Smooth cursor-reactive parallax; reduced-motion visitors get a calm static frame.
+- **Redesign implemented (v3): "architecture intelligence" editorial system**, fully replacing the space/planet metaphor the user had outgrown.
+  - Homepage: two-column editorial hero; interactive capability-graph canvas as the single continuously animated visual (nodes for Power Platform, .NET, cloud, AI, APIs, data; animated data pulses, subtle grid depth, proximity highlighting).
+  - Old ambient space canvas no longer mounted; homepage hero no longer a full-screen scene.
+  - One shared surface language for inner pages: calmer cards, consistent borders, one hover language, restrained/shorter page transitions.
+  - Motion reserved for the hero graph and meaningful interactions; global tilt and constant ambient loops removed.
+  - Mobile menu rewritten to expose real open/closed state.
 - Case-study template: breadcrumb, hero, evidence label, full narrative, architecture figure with caption and enlarge option, source links, prev/next navigation.
 - Components/patterns: project search with category/technology filters, result count, clear-filters, empty state; Architecture Lab gallery of 13 diagrams with lightbox; 7 interactive demos (Enterprise Scale Explorer, Invoice Automation Simulator, Performance Lab, API Mission Control, Release Control Room, Backend API Lab, AI Agent Studio) — all local, synthetic data, labeled, keyboard-accessible, resettable.
 - Responsive: two-column About/Contact sections stack on phones; mobile navigation implemented.
@@ -25,18 +26,18 @@
 
 ## Decisions, constraints & rationale
 
-- Hero evolution: image-drift → Earth-globe composition → current fully procedural scene. User explicitly rejected the Earth image and asked for a closer match to Fountain.com's first-screen style, urging creative freedom. Lesson: prefer original procedural/gradient-based scenes over recognizable imagery for this user.
-- Visual audit (latest pass, no changes made): the site reads as two different products — cinematic space homepage vs. restrained engineering dashboard — with too many simultaneous animations competing for attention. Recommended direction: a calmer "animated architecture system" — keep one memorable canvas node-graph visual matched to the navy/blue design tokens, remove global tilt and constant ambient motion, simplify hero hierarchy, reserve animation for meaningful interactions (tradeoff: less spectacle, stronger credibility/readability). Next step is this focused redesign, not adding more effects.
+- Hero evolution: image-drift → Earth-globe composition → fully procedural space scene → current architecture-graph editorial design. User explicitly rejected recognizable imagery, then asked for a full creative redesign ("be creative, don't stay stuck on current state"), which granted license to discard the space metaphor entirely.
+- Lesson learned: this user prefers bold reinvention over incremental polish; earlier "no changes" visual audit recommendation was effectively superseded by the user's redesign mandate.
+- Design principle established: exactly one signature animated visual per site; everything else stays quiet — tradeoff accepted of less spectacle for stronger credibility/readability.
 - Contact page deliberately has no contact details yet; includes a local-only brief builder (no network submission) pending approved details.
 - Site is a private preview: "Private preview / draft-review-required" banner plus `noindex` on every page; nothing published.
-- Preview server is blocked in the build environment — runtime smoke tests impossible; validation relies on type check, production build (516 KB JS / 150 KB gzipped), and bundle-content checks (13 case titles, 27/27 WebP images confirmed; hero image no longer referenced).
-- 27 images (26 case images + homepage concept illustration) served from existing folder, no duplication; homepage illustration now unused by hero.
+- Preview server is blocked in the build environment — runtime smoke tests impossible; validation relies on type check, production build, and bundle-content checks. Redesign passes typecheck and production build.
+- 27 images (26 case images + homepage concept illustration, now unused by hero) served from existing folder, no duplication.
 - SPA deep-link reloads rely on Vite's default SPA fallback; hosting must support it (noted in README).
 
 ## Open questions & assumptions
 
-- User has not yet responded to the "animated architecture system" redesign recommendation (single node-graph hero, calmer motion, tighter token alignment) — awaiting approval before touching animation/motion code.
-- Hero look revised twice already; expect further iteration and validate direction early before adding polish.
+- User has not yet reacted to the completed architecture-graph redesign; expect iteration on the new hero/graph look and validate direction early.
 - Awaiting user's explicit approval of the 13 case studies before any publication.
 - Awaiting approved contact details for the Contact page.
-- Visual/layout checks at specific screen sizes not yet done by the user — recommend a quick look in the app preview despite responsive design.
+- Visual/layout checks at specific screen sizes not yet done by the user — recommend a quick look in the app preview despite responsive design (build environment cannot render a browser).

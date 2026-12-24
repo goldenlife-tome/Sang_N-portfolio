@@ -9,10 +9,7 @@ export default function Home() {
 
   return (
     <>
-      <section className="hero hero--immersive">
-        <div className="hero__canvas-bg">
-          <HeroCanvas label="Animated space scene representing connected enterprise architecture, cloud platforms, automation, data and AI working as one system." />
-        </div>
+      <section className="hero hero--editorial">
         <div className="container hero__grid">
           <div className="hero__copy">
             <span className="hero__tagline">{homepageCopy.tagline}</span>
@@ -31,6 +28,13 @@ export default function Home() {
               <span>13 case studies</span>
               <span>7 interactive labs</span>
               <span>Draft review required</span>
+            </div>
+          </div>
+          <div className="hero__art">
+            <HeroCanvas label="Interactive architecture map connecting Power Platform, C# and .NET, cloud, AI, APIs and data systems." />
+            <div className="hero__art-caption">
+              <span>Architecture intelligence</span>
+              <span>Move across the map to inspect the connections</span>
             </div>
           </div>
         </div>
